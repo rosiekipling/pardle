@@ -13,23 +13,23 @@
     "stats": {
       "Driving Distance": "306.5 yds||tour avg: 299 yds",
       "Driving Accuracy": "65.7%||tour avg: 61%",
-      "SG: Off the Tee": "+0.76",
+      "SG: Off the Tee": "+0.75",
       "SG: Approach": "+1.18",
       "SG: Around Green": "+0.35",
       "SG: Putting": "+0.55",
-      "SG: Total": "+2.83"
+      "SG: Total": "+2.82"
     },
     "form": {
       "world_ranking": 1
     },
     "raw": {
-      "driving_dist": 7.515,
+      "driving_dist": 7.508,
       "driving_acc": 0.047,
-      "sg_ott": 0.756,
-      "sg_app": 1.177,
-      "sg_arg": 0.348,
-      "sg_putt": 0.549,
-      "sg_total": 2.83
+      "sg_ott": 0.754,
+      "sg_app": 1.175,
+      "sg_arg": 0.347,
+      "sg_putt": 0.548,
+      "sg_total": 2.824
     }
   },
   {
@@ -56,10 +56,10 @@
       "world_ranking": 2
     },
     "raw": {
-      "driving_dist": 20.098,
+      "driving_dist": 20.102,
       "driving_acc": -0.012,
-      "sg_ott": 1.002,
-      "sg_app": 0.89,
+      "sg_ott": 1.003,
+      "sg_app": 0.891,
       "sg_arg": 0.071,
       "sg_putt": -0.016,
       "sg_total": 1.948
@@ -89,13 +89,13 @@
       "world_ranking": 3
     },
     "raw": {
-      "driving_dist": -1.897,
+      "driving_dist": -1.898,
       "driving_acc": 0.033,
-      "sg_ott": 0.032,
-      "sg_app": 0.648,
+      "sg_ott": 0.031,
+      "sg_app": 0.647,
       "sg_arg": 0.369,
       "sg_putt": 0.484,
-      "sg_total": 1.534
+      "sg_total": 1.531
     }
   },
   {
@@ -113,22 +113,22 @@
       "Driving Distance": "312.3 yds||tour avg: 299 yds",
       "Driving Accuracy": "61.3%||tour avg: 61%",
       "SG: Off the Tee": "+0.74",
-      "SG: Approach": "+0.68",
+      "SG: Approach": "+0.67",
       "SG: Around Green": "+0.18",
-      "SG: Putting": "+0.06",
+      "SG: Putting": "+0.05",
       "SG: Total": "+1.65"
     },
     "form": {
       "world_ranking": 4
     },
     "raw": {
-      "driving_dist": 13.261,
+      "driving_dist": 13.255,
       "driving_acc": 0.003,
-      "sg_ott": 0.74,
-      "sg_app": 0.676,
+      "sg_ott": 0.738,
+      "sg_app": 0.674,
       "sg_arg": 0.183,
-      "sg_putt": 0.055,
-      "sg_total": 1.654
+      "sg_putt": 0.054,
+      "sg_total": 1.649
     }
   },
   {
@@ -145,8 +145,8 @@
     "stats": {
       "Driving Distance": "306.1 yds||tour avg: 299 yds",
       "Driving Accuracy": "57.9%||tour avg: 61%",
-      "SG: Off the Tee": "+0.14",
-      "SG: Approach": "+0.31",
+      "SG: Off the Tee": "+0.13",
+      "SG: Approach": "+0.30",
       "SG: Around Green": "+0.27",
       "SG: Putting": "+0.28",
       "SG: Total": "+0.99"
@@ -155,13 +155,13 @@
       "world_ranking": 5
     },
     "raw": {
-      "driving_dist": 7.107,
+      "driving_dist": 7.103,
       "driving_acc": -0.031,
-      "sg_ott": 0.136,
-      "sg_app": 0.307,
+      "sg_ott": 0.134,
+      "sg_app": 0.305,
       "sg_arg": 0.266,
-      "sg_putt": 0.285,
-      "sg_total": 0.994
+      "sg_putt": 0.284,
+      "sg_total": 0.989
     }
   },
   {
@@ -176,25 +176,25 @@
     "difficulty": "top40",
     "tour": "LIV",
     "stats": {
-      "Driving Distance": "312.4 yds||tour avg: 299 yds",
+      "Driving Distance": "312.3 yds||tour avg: 299 yds",
       "Driving Accuracy": "61.6%||tour avg: 61%",
       "SG: Off the Tee": "+0.69",
       "SG: Approach": "+0.35",
       "SG: Around Green": "+0.05",
       "SG: Putting": "+0.18",
-      "SG: Total": "+1.28"
+      "SG: Total": "+1.27"
     },
     "form": {
       "world_ranking": 6
     },
     "raw": {
-      "driving_dist": 13.356,
+      "driving_dist": 13.303,
       "driving_acc": 0.006,
       "sg_ott": 0.689,
       "sg_app": 0.355,
       "sg_arg": 0.05,
       "sg_putt": 0.182,
-      "sg_total": 1.276
+      "sg_total": 1.275
     }
   },
   {
@@ -212,8 +212,8 @@
       "Driving Distance": "314.6 yds||tour avg: 299 yds",
       "Driving Accuracy": "58.3%||tour avg: 61%",
       "SG: Off the Tee": "+0.72",
-      "SG: Approach": "+0.55",
-      "SG: Around Green": "+0.11",
+      "SG: Approach": "+0.54",
+      "SG: Around Green": "+0.10",
       "SG: Putting": "+0.30",
       "SG: Total": "+1.67"
     },
@@ -221,46 +221,13 @@
       "world_ranking": 7
     },
     "raw": {
-      "driving_dist": 15.616,
+      "driving_dist": 15.611,
       "driving_acc": -0.027,
-      "sg_ott": 0.717,
-      "sg_app": 0.545,
-      "sg_arg": 0.106,
-      "sg_putt": 0.301,
-      "sg_total": 1.67
-    }
-  },
-  {
-    "id": 12294,
-    "name": "Fleetwood, Tommy",
-    "first_name": "Tommy",
-    "last_name": "Fleetwood",
-    "country_name": "England",
-    "continent": "Europe",
-    "age": 35,
-    "amateur": false,
-    "difficulty": "top40",
-    "tour": "EURO",
-    "stats": {
-      "Driving Distance": "296.2 yds||tour avg: 299 yds",
-      "Driving Accuracy": "67.2%||tour avg: 61%",
-      "SG: Off the Tee": "+0.22",
-      "SG: Approach": "+0.41",
-      "SG: Around Green": "+0.31",
-      "SG: Putting": "+0.30",
-      "SG: Total": "+1.25"
-    },
-    "form": {
-      "world_ranking": 8
-    },
-    "raw": {
-      "driving_dist": -2.822,
-      "driving_acc": 0.062,
-      "sg_ott": 0.224,
-      "sg_app": 0.409,
-      "sg_arg": 0.312,
-      "sg_putt": 0.302,
-      "sg_total": 1.247
+      "sg_ott": 0.716,
+      "sg_app": 0.543,
+      "sg_arg": 0.105,
+      "sg_putt": 0.3,
+      "sg_total": 1.665
     }
   },
   {
@@ -284,16 +251,49 @@
       "SG: Total": "+1.85"
     },
     "form": {
+      "world_ranking": 8
+    },
+    "raw": {
+      "driving_dist": 13.194,
+      "driving_acc": 0.021,
+      "sg_ott": 0.861,
+      "sg_app": 0.736,
+      "sg_arg": 0.078,
+      "sg_putt": 0.17,
+      "sg_total": 1.846
+    }
+  },
+  {
+    "id": 12294,
+    "name": "Fleetwood, Tommy",
+    "first_name": "Tommy",
+    "last_name": "Fleetwood",
+    "country_name": "England",
+    "continent": "Europe",
+    "age": 35,
+    "amateur": false,
+    "difficulty": "top40",
+    "tour": "EURO",
+    "stats": {
+      "Driving Distance": "296.2 yds||tour avg: 299 yds",
+      "Driving Accuracy": "67.2%||tour avg: 61%",
+      "SG: Off the Tee": "+0.22",
+      "SG: Approach": "+0.41",
+      "SG: Around Green": "+0.31",
+      "SG: Putting": "+0.30",
+      "SG: Total": "+1.25"
+    },
+    "form": {
       "world_ranking": 9
     },
     "raw": {
-      "driving_dist": 13.204,
-      "driving_acc": 0.021,
-      "sg_ott": 0.863,
-      "sg_app": 0.738,
-      "sg_arg": 0.079,
-      "sg_putt": 0.171,
-      "sg_total": 1.85
+      "driving_dist": -2.821,
+      "driving_acc": 0.062,
+      "sg_ott": 0.224,
+      "sg_app": 0.409,
+      "sg_arg": 0.312,
+      "sg_putt": 0.302,
+      "sg_total": 1.247
     }
   },
   {
@@ -314,52 +314,19 @@
       "SG: Approach": "+0.63",
       "SG: Around Green": "+0.05",
       "SG: Putting": "+0.58",
-      "SG: Total": "+1.55"
+      "SG: Total": "+1.54"
     },
     "form": {
       "world_ranking": 10
     },
     "raw": {
-      "driving_dist": 8.239,
+      "driving_dist": 8.233,
       "driving_acc": -0.009,
-      "sg_ott": 0.292,
-      "sg_app": 0.63,
-      "sg_arg": 0.048,
-      "sg_putt": 0.577,
-      "sg_total": 1.547
-    }
-  },
-  {
-    "id": 14578,
-    "name": "Henley, Russell",
-    "first_name": "Russell",
-    "last_name": "Henley",
-    "country_name": "United States",
-    "continent": "North America",
-    "age": 37,
-    "amateur": false,
-    "difficulty": "top40",
-    "tour": "PGA",
-    "stats": {
-      "Driving Distance": "288.8 yds||tour avg: 299 yds",
-      "Driving Accuracy": "73.3%||tour avg: 61%",
-      "SG: Off the Tee": "+0.38",
-      "SG: Approach": "+0.41",
-      "SG: Around Green": "+0.11",
-      "SG: Putting": "+0.41",
-      "SG: Total": "+1.31"
-    },
-    "form": {
-      "world_ranking": 11
-    },
-    "raw": {
-      "driving_dist": -10.237,
-      "driving_acc": 0.123,
-      "sg_ott": 0.377,
-      "sg_app": 0.413,
-      "sg_arg": 0.112,
-      "sg_putt": 0.406,
-      "sg_total": 1.309
+      "sg_ott": 0.291,
+      "sg_app": 0.628,
+      "sg_arg": 0.047,
+      "sg_putt": 0.576,
+      "sg_total": 1.542
     }
   },
   {
@@ -380,19 +347,52 @@
       "SG: Approach": "+0.73",
       "SG: Around Green": "+0.18",
       "SG: Putting": "+0.03",
-      "SG: Total": "+1.40"
+      "SG: Total": "+1.39"
+    },
+    "form": {
+      "world_ranking": 11
+    },
+    "raw": {
+      "driving_dist": 0.066,
+      "driving_acc": 0.053,
+      "sg_ott": 0.461,
+      "sg_app": 0.727,
+      "sg_arg": 0.176,
+      "sg_putt": 0.029,
+      "sg_total": 1.394
+    }
+  },
+  {
+    "id": 14578,
+    "name": "Henley, Russell",
+    "first_name": "Russell",
+    "last_name": "Henley",
+    "country_name": "United States",
+    "continent": "North America",
+    "age": 37,
+    "amateur": false,
+    "difficulty": "top40",
+    "tour": "PGA",
+    "stats": {
+      "Driving Distance": "288.8 yds||tour avg: 299 yds",
+      "Driving Accuracy": "73.2%||tour avg: 61%",
+      "SG: Off the Tee": "+0.38",
+      "SG: Approach": "+0.41",
+      "SG: Around Green": "+0.11",
+      "SG: Putting": "+0.41",
+      "SG: Total": "+1.30"
     },
     "form": {
       "world_ranking": 12
     },
     "raw": {
-      "driving_dist": 0.068,
-      "driving_acc": 0.053,
-      "sg_ott": 0.462,
-      "sg_app": 0.729,
-      "sg_arg": 0.176,
-      "sg_putt": 0.03,
-      "sg_total": 1.397
+      "driving_dist": -10.242,
+      "driving_acc": 0.122,
+      "sg_ott": 0.376,
+      "sg_app": 0.411,
+      "sg_arg": 0.112,
+      "sg_putt": 0.406,
+      "sg_total": 1.304
     }
   },
   {
@@ -407,7 +407,7 @@
     "difficulty": "top40",
     "tour": "PGA",
     "stats": {
-      "Driving Distance": "298.0 yds||tour avg: 299 yds",
+      "Driving Distance": "297.9 yds||tour avg: 299 yds",
       "Driving Accuracy": "69.0%||tour avg: 61%",
       "SG: Off the Tee": "+0.45",
       "SG: Approach": "+0.63",
@@ -419,13 +419,13 @@
       "world_ranking": 13
     },
     "raw": {
-      "driving_dist": -1.047,
+      "driving_dist": -1.05,
       "driving_acc": 0.08,
       "sg_ott": 0.453,
-      "sg_app": 0.633,
-      "sg_arg": -0.001,
-      "sg_putt": 0.248,
-      "sg_total": 1.333
+      "sg_app": 0.632,
+      "sg_arg": -0.002,
+      "sg_putt": 0.247,
+      "sg_total": 1.33
     }
   },
   {
@@ -446,19 +446,19 @@
       "SG: Approach": "+0.51",
       "SG: Around Green": "+0.11",
       "SG: Putting": "+0.39",
-      "SG: Total": "+1.12"
+      "SG: Total": "+1.11"
     },
     "form": {
       "world_ranking": 14
     },
     "raw": {
-      "driving_dist": -0.042,
+      "driving_dist": -0.039,
       "driving_acc": 0.034,
-      "sg_ott": 0.105,
-      "sg_app": 0.507,
+      "sg_ott": 0.104,
+      "sg_app": 0.506,
       "sg_arg": 0.113,
       "sg_putt": 0.391,
-      "sg_total": 1.116
+      "sg_total": 1.115
     }
   },
   {
@@ -475,8 +475,8 @@
     "stats": {
       "Driving Distance": "296.3 yds||tour avg: 299 yds",
       "Driving Accuracy": "68.8%||tour avg: 61%",
-      "SG: Off the Tee": "+0.44",
-      "SG: Approach": "+0.85",
+      "SG: Off the Tee": "+0.43",
+      "SG: Approach": "+0.84",
       "SG: Around Green": "+0.24",
       "SG: Putting": "+0.02",
       "SG: Total": "+1.54"
@@ -485,13 +485,13 @@
       "world_ranking": 15
     },
     "raw": {
-      "driving_dist": -2.659,
+      "driving_dist": -2.666,
       "driving_acc": 0.078,
-      "sg_ott": 0.436,
-      "sg_app": 0.846,
-      "sg_arg": 0.24,
-      "sg_putt": 0.019,
-      "sg_total": 1.541
+      "sg_ott": 0.435,
+      "sg_app": 0.845,
+      "sg_arg": 0.239,
+      "sg_putt": 0.018,
+      "sg_total": 1.538
     }
   },
   {
@@ -518,13 +518,13 @@
       "world_ranking": 16
     },
     "raw": {
-      "driving_dist": 5.733,
+      "driving_dist": 5.694,
       "driving_acc": -0.026,
       "sg_ott": 0.095,
       "sg_app": 0.575,
       "sg_arg": 0.146,
       "sg_putt": 0.071,
-      "sg_total": 0.887
+      "sg_total": 0.888
     }
   },
   {
@@ -545,19 +545,52 @@
       "SG: Approach": "+0.43",
       "SG: Around Green": "+0.08",
       "SG: Putting": "+0.56",
-      "SG: Total": "+1.33"
+      "SG: Total": "+1.32"
     },
     "form": {
       "world_ranking": 17
     },
     "raw": {
-      "driving_dist": -0.417,
+      "driving_dist": -0.427,
       "driving_acc": 0.038,
-      "sg_ott": 0.259,
-      "sg_app": 0.434,
-      "sg_arg": 0.081,
-      "sg_putt": 0.558,
-      "sg_total": 1.331
+      "sg_ott": 0.256,
+      "sg_app": 0.43,
+      "sg_arg": 0.079,
+      "sg_putt": 0.556,
+      "sg_total": 1.321
+    }
+  },
+  {
+    "id": 29197,
+    "name": "Brennan, Michael",
+    "first_name": "Michael",
+    "last_name": "Brennan",
+    "country_name": "United States",
+    "continent": "North America",
+    "age": 24,
+    "amateur": false,
+    "difficulty": "top40",
+    "tour": "PGA",
+    "stats": {
+      "Driving Distance": "315.4 yds||tour avg: 299 yds",
+      "Driving Accuracy": "59.9%||tour avg: 61%",
+      "SG: Off the Tee": "+0.72",
+      "SG: Approach": "+0.35",
+      "SG: Around Green": "-0.19",
+      "SG: Putting": "+0.22",
+      "SG: Total": "+1.09"
+    },
+    "form": {
+      "world_ranking": 18
+    },
+    "raw": {
+      "driving_dist": 16.448,
+      "driving_acc": -0.011,
+      "sg_ott": 0.718,
+      "sg_app": 0.347,
+      "sg_arg": -0.193,
+      "sg_putt": 0.221,
+      "sg_total": 1.093
     }
   },
   {
@@ -581,49 +614,16 @@
       "SG: Total": "+0.41"
     },
     "form": {
-      "world_ranking": 18
-    },
-    "raw": {
-      "driving_dist": 2.369,
-      "driving_acc": 0.008,
-      "sg_ott": 0.13,
-      "sg_app": 0.452,
-      "sg_arg": -0.103,
-      "sg_putt": -0.068,
-      "sg_total": 0.411
-    }
-  },
-  {
-    "id": 29197,
-    "name": "Brennan, Michael",
-    "first_name": "Michael",
-    "last_name": "Brennan",
-    "country_name": "United States",
-    "continent": "North America",
-    "age": 24,
-    "amateur": false,
-    "difficulty": "top40",
-    "tour": "PGA",
-    "stats": {
-      "Driving Distance": "315.5 yds||tour avg: 299 yds",
-      "Driving Accuracy": "59.9%||tour avg: 61%",
-      "SG: Off the Tee": "+0.72",
-      "SG: Approach": "+0.35",
-      "SG: Around Green": "-0.19",
-      "SG: Putting": "+0.22",
-      "SG: Total": "+1.10"
-    },
-    "form": {
       "world_ranking": 19
     },
     "raw": {
-      "driving_dist": 16.457,
-      "driving_acc": -0.011,
-      "sg_ott": 0.72,
-      "sg_app": 0.349,
-      "sg_arg": -0.192,
-      "sg_putt": 0.222,
-      "sg_total": 1.1
+      "driving_dist": 2.36,
+      "driving_acc": 0.008,
+      "sg_ott": 0.129,
+      "sg_app": 0.451,
+      "sg_arg": -0.103,
+      "sg_putt": -0.069,
+      "sg_total": 0.409
     }
   },
   {
@@ -650,13 +650,13 @@
       "world_ranking": 20
     },
     "raw": {
-      "driving_dist": -10.39,
+      "driving_dist": -10.388,
       "driving_acc": 0.114,
       "sg_ott": 0.17,
       "sg_app": 0.58,
-      "sg_arg": 0.14,
-      "sg_putt": -0.136,
-      "sg_total": 0.754
+      "sg_arg": 0.141,
+      "sg_putt": -0.137,
+      "sg_total": 0.753
     }
   },
   {
@@ -683,13 +683,13 @@
       "world_ranking": 21
     },
     "raw": {
-      "driving_dist": 12.282,
+      "driving_dist": 12.284,
       "driving_acc": -0.005,
       "sg_ott": 0.556,
-      "sg_app": 0.886,
+      "sg_app": 0.885,
       "sg_arg": 0.097,
-      "sg_putt": 0.2,
-      "sg_total": 1.74
+      "sg_putt": 0.199,
+      "sg_total": 1.737
     }
   },
   {
@@ -716,13 +716,13 @@
       "world_ranking": 22
     },
     "raw": {
-      "driving_dist": 3.662,
+      "driving_dist": 3.659,
       "driving_acc": 0.008,
-      "sg_ott": 0.334,
-      "sg_app": 0.174,
+      "sg_ott": 0.333,
+      "sg_app": 0.173,
       "sg_arg": 0.16,
-      "sg_putt": 0.541,
-      "sg_total": 1.21
+      "sg_putt": 0.54,
+      "sg_total": 1.207
     }
   },
   {
@@ -749,13 +749,13 @@
       "world_ranking": 23
     },
     "raw": {
-      "driving_dist": 5.872,
+      "driving_dist": 5.875,
       "driving_acc": -0.043,
-      "sg_ott": 0.093,
+      "sg_ott": 0.094,
       "sg_app": 0.291,
-      "sg_arg": -0.029,
+      "sg_arg": -0.028,
       "sg_putt": 0.085,
-      "sg_total": 0.44
+      "sg_total": 0.441
     }
   },
   {
@@ -776,7 +776,7 @@
       "SG: Approach": "+0.69",
       "SG: Around Green": "+0.09",
       "SG: Putting": "+0.12",
-      "SG: Total": "+1.41"
+      "SG: Total": "+1.40"
     },
     "form": {
       "world_ranking": 24
@@ -784,11 +784,11 @@
     "raw": {
       "driving_dist": 5.221,
       "driving_acc": 0.032,
-      "sg_ott": 0.513,
-      "sg_app": 0.691,
+      "sg_ott": 0.512,
+      "sg_app": 0.689,
       "sg_arg": 0.087,
-      "sg_putt": 0.116,
-      "sg_total": 1.407
+      "sg_putt": 0.115,
+      "sg_total": 1.402
     }
   },
   {
@@ -803,25 +803,25 @@
     "difficulty": "top40",
     "tour": "PGA",
     "stats": {
-      "Driving Distance": "292.6 yds||tour avg: 299 yds",
-      "Driving Accuracy": "65.1%||tour avg: 61%",
-      "SG: Off the Tee": "-0.04",
-      "SG: Approach": "+0.02",
-      "SG: Around Green": "+0.15",
-      "SG: Putting": "+0.44",
-      "SG: Total": "+0.57"
+      "Driving Distance": "292.1 yds||tour avg: 299 yds",
+      "Driving Accuracy": "65.8%||tour avg: 61%",
+      "SG: Off the Tee": "+0.00",
+      "SG: Approach": "+0.08",
+      "SG: Around Green": "+0.16",
+      "SG: Putting": "+0.45",
+      "SG: Total": "+0.69"
     },
     "form": {
       "world_ranking": 25
     },
     "raw": {
-      "driving_dist": -6.422,
-      "driving_acc": 0.041,
-      "sg_ott": -0.045,
-      "sg_app": 0.022,
-      "sg_arg": 0.153,
-      "sg_putt": 0.443,
-      "sg_total": 0.572
+      "driving_dist": -6.894,
+      "driving_acc": 0.048,
+      "sg_ott": 0.004,
+      "sg_app": 0.076,
+      "sg_arg": 0.163,
+      "sg_putt": 0.449,
+      "sg_total": 0.692
     }
   },
   {
@@ -836,25 +836,58 @@
     "difficulty": "top40",
     "tour": "PGA",
     "stats": {
-      "Driving Distance": "299.9 yds||tour avg: 299 yds",
+      "Driving Distance": "299.8 yds||tour avg: 299 yds",
       "Driving Accuracy": "61.8%||tour avg: 61%",
       "SG: Off the Tee": "+0.09",
       "SG: Approach": "+0.50",
       "SG: Around Green": "+0.32",
-      "SG: Putting": "+0.23",
-      "SG: Total": "+1.14"
+      "SG: Putting": "+0.22",
+      "SG: Total": "+1.13"
     },
     "form": {
       "world_ranking": 26
     },
     "raw": {
-      "driving_dist": 0.853,
+      "driving_dist": 0.846,
       "driving_acc": 0.008,
-      "sg_ott": 0.088,
-      "sg_app": 0.5,
-      "sg_arg": 0.323,
-      "sg_putt": 0.225,
-      "sg_total": 1.136
+      "sg_ott": 0.086,
+      "sg_app": 0.497,
+      "sg_arg": 0.322,
+      "sg_putt": 0.224,
+      "sg_total": 1.129
+    }
+  },
+  {
+    "id": 16841,
+    "name": "Lee, Min Woo",
+    "first_name": "Min Woo",
+    "last_name": "Lee",
+    "country_name": "Australia",
+    "continent": "Oceania",
+    "age": 28,
+    "amateur": false,
+    "difficulty": "top40",
+    "tour": "PGA",
+    "stats": {
+      "Driving Distance": "313.6 yds||tour avg: 299 yds",
+      "Driving Accuracy": "59.1%||tour avg: 61%",
+      "SG: Off the Tee": "+0.45",
+      "SG: Approach": "+0.28",
+      "SG: Around Green": "+0.23",
+      "SG: Putting": "+0.24",
+      "SG: Total": "+1.20"
+    },
+    "form": {
+      "world_ranking": 27
+    },
+    "raw": {
+      "driving_dist": 14.628,
+      "driving_acc": -0.019,
+      "sg_ott": 0.447,
+      "sg_app": 0.275,
+      "sg_arg": 0.235,
+      "sg_putt": 0.24,
+      "sg_total": 1.197
     }
   },
   {
@@ -875,52 +908,19 @@
       "SG: Approach": "+0.72",
       "SG: Around Green": "+0.12",
       "SG: Putting": "+0.20",
-      "SG: Total": "+1.34"
-    },
-    "form": {
-      "world_ranking": 27
-    },
-    "raw": {
-      "driving_dist": -2.388,
-      "driving_acc": 0.061,
-      "sg_ott": 0.298,
-      "sg_app": 0.724,
-      "sg_arg": 0.117,
-      "sg_putt": 0.197,
-      "sg_total": 1.336
-    }
-  },
-  {
-    "id": 16841,
-    "name": "Lee, Min Woo",
-    "first_name": "Min Woo",
-    "last_name": "Lee",
-    "country_name": "Australia",
-    "continent": "Oceania",
-    "age": 28,
-    "amateur": false,
-    "difficulty": "top40",
-    "tour": "PGA",
-    "stats": {
-      "Driving Distance": "313.2 yds||tour avg: 299 yds",
-      "Driving Accuracy": "59.3%||tour avg: 61%",
-      "SG: Off the Tee": "+0.44",
-      "SG: Approach": "+0.30",
-      "SG: Around Green": "+0.24",
-      "SG: Putting": "+0.26",
-      "SG: Total": "+1.25"
+      "SG: Total": "+1.33"
     },
     "form": {
       "world_ranking": 28
     },
     "raw": {
-      "driving_dist": 14.239,
-      "driving_acc": -0.017,
-      "sg_ott": 0.444,
-      "sg_app": 0.301,
-      "sg_arg": 0.245,
-      "sg_putt": 0.255,
-      "sg_total": 1.246
+      "driving_dist": -2.394,
+      "driving_acc": 0.061,
+      "sg_ott": 0.296,
+      "sg_app": 0.721,
+      "sg_arg": 0.116,
+      "sg_putt": 0.196,
+      "sg_total": 1.329
     }
   },
   {
@@ -941,19 +941,19 @@
       "SG: Approach": "+0.52",
       "SG: Around Green": "+0.32",
       "SG: Putting": "+0.05",
-      "SG: Total": "+1.05"
+      "SG: Total": "+1.04"
     },
     "form": {
       "world_ranking": 29
     },
     "raw": {
-      "driving_dist": -1.003,
+      "driving_dist": -1.013,
       "driving_acc": 0.027,
-      "sg_ott": 0.155,
-      "sg_app": 0.524,
-      "sg_arg": 0.318,
+      "sg_ott": 0.153,
+      "sg_app": 0.522,
+      "sg_arg": 0.317,
       "sg_putt": 0.051,
-      "sg_total": 1.048
+      "sg_total": 1.044
     }
   },
   {
@@ -980,13 +980,13 @@
       "world_ranking": 30
     },
     "raw": {
-      "driving_dist": 3.974,
+      "driving_dist": 3.969,
       "driving_acc": 0.013,
-      "sg_ott": 0.367,
-      "sg_app": 0.951,
-      "sg_arg": 0.169,
-      "sg_putt": 0.015,
-      "sg_total": 1.503
+      "sg_ott": 0.366,
+      "sg_app": 0.949,
+      "sg_arg": 0.168,
+      "sg_putt": 0.014,
+      "sg_total": 1.498
     }
   },
   {
@@ -1013,46 +1013,13 @@
       "world_ranking": 31
     },
     "raw": {
-      "driving_dist": 6.763,
+      "driving_dist": 6.769,
       "driving_acc": 0.001,
-      "sg_ott": 0.328,
+      "sg_ott": 0.329,
       "sg_app": 0.198,
-      "sg_arg": 0.033,
+      "sg_arg": 0.034,
       "sg_putt": 0.325,
-      "sg_total": 0.885
-    }
-  },
-  {
-    "id": 14139,
-    "name": "Thomas, Justin",
-    "first_name": "Justin",
-    "last_name": "Thomas",
-    "country_name": "United States",
-    "continent": "North America",
-    "age": 33,
-    "amateur": false,
-    "difficulty": "top40",
-    "tour": "PGA",
-    "stats": {
-      "Driving Distance": "303.3 yds||tour avg: 299 yds",
-      "Driving Accuracy": "61.8%||tour avg: 61%",
-      "SG: Off the Tee": "+0.28",
-      "SG: Approach": "+0.34",
-      "SG: Around Green": "+0.49",
-      "SG: Putting": "+0.19",
-      "SG: Total": "+1.29"
-    },
-    "form": {
-      "world_ranking": 32
-    },
-    "raw": {
-      "driving_dist": 4.349,
-      "driving_acc": 0.008,
-      "sg_ott": 0.277,
-      "sg_app": 0.335,
-      "sg_arg": 0.489,
-      "sg_putt": 0.189,
-      "sg_total": 1.29
+      "sg_total": 0.886
     }
   },
   {
@@ -1071,21 +1038,54 @@
       "Driving Accuracy": "61.1%||tour avg: 61%",
       "SG: Off the Tee": "+0.00",
       "SG: Approach": "+0.51",
-      "SG: Around Green": "+0.30",
+      "SG: Around Green": "+0.31",
       "SG: Putting": "-0.16",
-      "SG: Total": "+0.65"
+      "SG: Total": "+0.66"
+    },
+    "form": {
+      "world_ranking": 32
+    },
+    "raw": {
+      "driving_dist": -1.977,
+      "driving_acc": 0.001,
+      "sg_ott": 0.004,
+      "sg_app": 0.507,
+      "sg_arg": 0.306,
+      "sg_putt": -0.161,
+      "sg_total": 0.655
+    }
+  },
+  {
+    "id": 14139,
+    "name": "Thomas, Justin",
+    "first_name": "Justin",
+    "last_name": "Thomas",
+    "country_name": "United States",
+    "continent": "North America",
+    "age": 33,
+    "amateur": false,
+    "difficulty": "top40",
+    "tour": "PGA",
+    "stats": {
+      "Driving Distance": "303.3 yds||tour avg: 299 yds",
+      "Driving Accuracy": "61.8%||tour avg: 61%",
+      "SG: Off the Tee": "+0.28",
+      "SG: Approach": "+0.33",
+      "SG: Around Green": "+0.49",
+      "SG: Putting": "+0.19",
+      "SG: Total": "+1.29"
     },
     "form": {
       "world_ranking": 33
     },
     "raw": {
-      "driving_dist": -1.989,
-      "driving_acc": 0.001,
-      "sg_ott": 0.003,
-      "sg_app": 0.505,
-      "sg_arg": 0.305,
-      "sg_putt": -0.162,
-      "sg_total": 0.65
+      "driving_dist": 4.34,
+      "driving_acc": 0.008,
+      "sg_ott": 0.276,
+      "sg_app": 0.334,
+      "sg_arg": 0.488,
+      "sg_putt": 0.189,
+      "sg_total": 1.287
     }
   },
   {
@@ -1104,21 +1104,21 @@
       "Driving Accuracy": "62.3%||tour avg: 61%",
       "SG: Off the Tee": "+0.40",
       "SG: Approach": "+0.50",
-      "SG: Around Green": "+0.04",
+      "SG: Around Green": "+0.05",
       "SG: Putting": "+0.28",
-      "SG: Total": "+1.22"
+      "SG: Total": "+1.23"
     },
     "form": {
       "world_ranking": 34
     },
     "raw": {
-      "driving_dist": 5.877,
+      "driving_dist": 5.895,
       "driving_acc": 0.013,
-      "sg_ott": 0.395,
-      "sg_app": 0.5,
-      "sg_arg": 0.045,
-      "sg_putt": 0.281,
-      "sg_total": 1.221
+      "sg_ott": 0.397,
+      "sg_app": 0.503,
+      "sg_arg": 0.047,
+      "sg_putt": 0.282,
+      "sg_total": 1.228
     }
   },
   {
@@ -1136,22 +1136,22 @@
       "Driving Distance": "308.8 yds||tour avg: 299 yds",
       "Driving Accuracy": "63.9%||tour avg: 61%",
       "SG: Off the Tee": "+0.64",
-      "SG: Approach": "+0.46",
+      "SG: Approach": "+0.45",
       "SG: Around Green": "+0.14",
       "SG: Putting": "+0.04",
-      "SG: Total": "+1.27"
+      "SG: Total": "+1.26"
     },
     "form": {
       "world_ranking": 35
     },
     "raw": {
-      "driving_dist": 9.762,
+      "driving_dist": 9.756,
       "driving_acc": 0.029,
-      "sg_ott": 0.641,
-      "sg_app": 0.456,
-      "sg_arg": 0.136,
-      "sg_putt": 0.036,
-      "sg_total": 1.268
+      "sg_ott": 0.639,
+      "sg_app": 0.454,
+      "sg_arg": 0.135,
+      "sg_putt": 0.035,
+      "sg_total": 1.262
     }
   },
   {
@@ -1166,25 +1166,25 @@
     "difficulty": "top40",
     "tour": "LIV",
     "stats": {
-      "Driving Distance": "311.1 yds||tour avg: 299 yds",
+      "Driving Distance": "311.0 yds||tour avg: 299 yds",
       "Driving Accuracy": "60.7%||tour avg: 61%",
       "SG: Off the Tee": "+0.50",
       "SG: Approach": "+0.83",
       "SG: Around Green": "-0.01",
       "SG: Putting": "+0.04",
-      "SG: Total": "+1.36"
+      "SG: Total": "+1.35"
     },
     "form": {
       "world_ranking": 36
     },
     "raw": {
-      "driving_dist": 12.09,
+      "driving_dist": 12.029,
       "driving_acc": -0.003,
-      "sg_ott": 0.5,
+      "sg_ott": 0.499,
       "sg_app": 0.831,
       "sg_arg": -0.014,
       "sg_putt": 0.039,
-      "sg_total": 1.356
+      "sg_total": 1.355
     }
   },
   {
@@ -1204,20 +1204,20 @@
       "SG: Off the Tee": "-0.30",
       "SG: Approach": "+0.40",
       "SG: Around Green": "+0.18",
-      "SG: Putting": "+0.40",
+      "SG: Putting": "+0.39",
       "SG: Total": "+0.67"
     },
     "form": {
       "world_ranking": 37
     },
     "raw": {
-      "driving_dist": -0.468,
+      "driving_dist": -0.472,
       "driving_acc": -0.033,
-      "sg_ott": -0.299,
-      "sg_app": 0.4,
+      "sg_ott": -0.301,
+      "sg_app": 0.398,
       "sg_arg": 0.177,
-      "sg_putt": 0.395,
-      "sg_total": 0.673
+      "sg_putt": 0.394,
+      "sg_total": 0.668
     }
   },
   {
@@ -1244,13 +1244,13 @@
       "world_ranking": 38
     },
     "raw": {
-      "driving_dist": -4.425,
+      "driving_dist": -4.43,
       "driving_acc": 0.05,
-      "sg_ott": 0.253,
-      "sg_app": 0.267,
-      "sg_arg": 0.058,
-      "sg_putt": 0.238,
-      "sg_total": 0.815
+      "sg_ott": 0.251,
+      "sg_app": 0.265,
+      "sg_arg": 0.057,
+      "sg_putt": 0.237,
+      "sg_total": 0.81
     }
   },
   {
@@ -1268,7 +1268,7 @@
       "Driving Distance": "314.7 yds||tour avg: 299 yds",
       "Driving Accuracy": "56.0%||tour avg: 61%",
       "SG: Off the Tee": "+0.35",
-      "SG: Approach": "+0.14",
+      "SG: Approach": "+0.13",
       "SG: Around Green": "-0.03",
       "SG: Putting": "-0.07",
       "SG: Total": "+0.39"
@@ -1277,13 +1277,13 @@
       "world_ranking": 39
     },
     "raw": {
-      "driving_dist": 15.721,
+      "driving_dist": 15.718,
       "driving_acc": -0.05,
-      "sg_ott": 0.349,
-      "sg_app": 0.135,
+      "sg_ott": 0.348,
+      "sg_app": 0.134,
       "sg_arg": -0.025,
       "sg_putt": -0.066,
-      "sg_total": 0.394
+      "sg_total": 0.391
     }
   },
   {
@@ -1300,7 +1300,7 @@
     "stats": {
       "Driving Distance": "317.2 yds||tour avg: 299 yds",
       "Driving Accuracy": "56.8%||tour avg: 61%",
-      "SG: Off the Tee": "+0.51",
+      "SG: Off the Tee": "+0.50",
       "SG: Approach": "+0.41",
       "SG: Around Green": "+0.03",
       "SG: Putting": "+0.21",
@@ -1310,13 +1310,46 @@
       "world_ranking": 40
     },
     "raw": {
-      "driving_dist": 18.239,
+      "driving_dist": 18.155,
       "driving_acc": -0.042,
-      "sg_ott": 0.505,
-      "sg_app": 0.413,
+      "sg_ott": 0.503,
+      "sg_app": 0.411,
       "sg_arg": 0.033,
-      "sg_putt": 0.209,
-      "sg_total": 1.16
+      "sg_putt": 0.208,
+      "sg_total": 1.155
+    }
+  },
+  {
+    "id": 6430,
+    "name": "Scott, Adam",
+    "first_name": "Adam",
+    "last_name": "Scott",
+    "country_name": "Australia",
+    "continent": "Oceania",
+    "age": 46,
+    "amateur": false,
+    "difficulty": "top100",
+    "tour": "PGA",
+    "stats": {
+      "Driving Distance": "303.3 yds||tour avg: 299 yds",
+      "Driving Accuracy": "61.8%||tour avg: 61%",
+      "SG: Off the Tee": "+0.46",
+      "SG: Approach": "+0.85",
+      "SG: Around Green": "+0.00",
+      "SG: Putting": "-0.09",
+      "SG: Total": "+1.21"
+    },
+    "form": {
+      "world_ranking": 41
+    },
+    "raw": {
+      "driving_dist": 4.282,
+      "driving_acc": 0.008,
+      "sg_ott": 0.456,
+      "sg_app": 0.847,
+      "sg_arg": 0.0,
+      "sg_putt": -0.09,
+      "sg_total": 1.214
     }
   },
   {
@@ -1336,20 +1369,20 @@
       "SG: Off the Tee": "+0.56",
       "SG: Approach": "+0.37",
       "SG: Around Green": "-0.24",
-      "SG: Putting": "-0.13",
-      "SG: Total": "+0.56"
+      "SG: Putting": "-0.14",
+      "SG: Total": "+0.55"
     },
     "form": {
-      "world_ranking": 41
+      "world_ranking": 42
     },
     "raw": {
-      "driving_dist": 9.528,
+      "driving_dist": 9.524,
       "driving_acc": 0.016,
-      "sg_ott": 0.56,
-      "sg_app": 0.371,
-      "sg_arg": -0.242,
-      "sg_putt": -0.134,
-      "sg_total": 0.555
+      "sg_ott": 0.559,
+      "sg_app": 0.37,
+      "sg_arg": -0.243,
+      "sg_putt": -0.135,
+      "sg_total": 0.551
     }
   },
   {
@@ -1370,85 +1403,19 @@
       "SG: Approach": "+0.65",
       "SG: Around Green": "+0.02",
       "SG: Putting": "+0.17",
-      "SG: Total": "+1.17"
-    },
-    "form": {
-      "world_ranking": 42
-    },
-    "raw": {
-      "driving_dist": 0.74,
-      "driving_acc": 0.028,
-      "sg_ott": 0.323,
-      "sg_app": 0.654,
-      "sg_arg": 0.022,
-      "sg_putt": 0.167,
-      "sg_total": 1.165
-    }
-  },
-  {
-    "id": 6430,
-    "name": "Scott, Adam",
-    "first_name": "Adam",
-    "last_name": "Scott",
-    "country_name": "Australia",
-    "continent": "Oceania",
-    "age": 46,
-    "amateur": false,
-    "difficulty": "top100",
-    "tour": "PGA",
-    "stats": {
-      "Driving Distance": "303.2 yds||tour avg: 299 yds",
-      "Driving Accuracy": "61.8%||tour avg: 61%",
-      "SG: Off the Tee": "+0.44",
-      "SG: Approach": "+0.83",
-      "SG: Around Green": "-0.01",
-      "SG: Putting": "-0.10",
       "SG: Total": "+1.16"
     },
     "form": {
       "world_ranking": 43
     },
     "raw": {
-      "driving_dist": 4.183,
-      "driving_acc": 0.008,
-      "sg_ott": 0.437,
-      "sg_app": 0.835,
-      "sg_arg": -0.008,
-      "sg_putt": -0.103,
-      "sg_total": 1.162
-    }
-  },
-  {
-    "id": 17511,
-    "name": "Straka, Sepp",
-    "first_name": "Sepp",
-    "last_name": "Straka",
-    "country_name": "Austria",
-    "continent": "Europe",
-    "age": 33,
-    "amateur": false,
-    "difficulty": "top100",
-    "tour": "PGA",
-    "stats": {
-      "Driving Distance": "293.8 yds||tour avg: 299 yds",
-      "Driving Accuracy": "64.3%||tour avg: 61%",
-      "SG: Off the Tee": "-0.04",
-      "SG: Approach": "+0.19",
-      "SG: Around Green": "-0.05",
-      "SG: Putting": "+0.06",
-      "SG: Total": "+0.15"
-    },
-    "form": {
-      "world_ranking": 44
-    },
-    "raw": {
-      "driving_dist": -5.246,
-      "driving_acc": 0.033,
-      "sg_ott": -0.044,
-      "sg_app": 0.187,
-      "sg_arg": -0.051,
-      "sg_putt": 0.058,
-      "sg_total": 0.15
+      "driving_dist": 0.741,
+      "driving_acc": 0.028,
+      "sg_ott": 0.322,
+      "sg_app": 0.653,
+      "sg_arg": 0.022,
+      "sg_putt": 0.166,
+      "sg_total": 1.163
     }
   },
   {
@@ -1467,21 +1434,87 @@
       "Driving Accuracy": "61.7%||tour avg: 61%",
       "SG: Off the Tee": "+0.38",
       "SG: Approach": "+0.59",
-      "SG: Around Green": "+0.00",
-      "SG: Putting": "-0.05",
+      "SG: Around Green": "-0.00",
+      "SG: Putting": "-0.06",
       "SG: Total": "+0.92"
+    },
+    "form": {
+      "world_ranking": 44
+    },
+    "raw": {
+      "driving_dist": 7.208,
+      "driving_acc": 0.007,
+      "sg_ott": 0.382,
+      "sg_app": 0.59,
+      "sg_arg": -0.001,
+      "sg_putt": -0.055,
+      "sg_total": 0.915
+    }
+  },
+  {
+    "id": 17511,
+    "name": "Straka, Sepp",
+    "first_name": "Sepp",
+    "last_name": "Straka",
+    "country_name": "Austria",
+    "continent": "Europe",
+    "age": 33,
+    "amateur": false,
+    "difficulty": "top100",
+    "tour": "PGA",
+    "stats": {
+      "Driving Distance": "293.8 yds||tour avg: 299 yds",
+      "Driving Accuracy": "64.3%||tour avg: 61%",
+      "SG: Off the Tee": "-0.05",
+      "SG: Approach": "+0.19",
+      "SG: Around Green": "-0.05",
+      "SG: Putting": "+0.06",
+      "SG: Total": "+0.15"
     },
     "form": {
       "world_ranking": 45
     },
     "raw": {
-      "driving_dist": 7.213,
-      "driving_acc": 0.007,
-      "sg_ott": 0.383,
-      "sg_app": 0.591,
-      "sg_arg": 0.0,
-      "sg_putt": -0.054,
-      "sg_total": 0.92
+      "driving_dist": -5.25,
+      "driving_acc": 0.033,
+      "sg_ott": -0.046,
+      "sg_app": 0.186,
+      "sg_arg": -0.051,
+      "sg_putt": 0.057,
+      "sg_total": 0.146
+    }
+  },
+  {
+    "id": 23602,
+    "name": "Hojgaard, Nicolai",
+    "first_name": "Nicolai",
+    "last_name": "Hojgaard",
+    "country_name": "Denmark",
+    "continent": "Europe",
+    "age": 25,
+    "amateur": false,
+    "difficulty": "top100",
+    "tour": "PGA",
+    "stats": {
+      "Driving Distance": "313.9 yds||tour avg: 299 yds",
+      "Driving Accuracy": "53.3%||tour avg: 61%",
+      "SG: Off the Tee": "-0.08",
+      "SG: Approach": "+0.27",
+      "SG: Around Green": "+0.06",
+      "SG: Putting": "-0.01",
+      "SG: Total": "+0.25"
+    },
+    "form": {
+      "world_ranking": 46
+    },
+    "raw": {
+      "driving_dist": 14.894,
+      "driving_acc": -0.077,
+      "sg_ott": -0.076,
+      "sg_app": 0.272,
+      "sg_arg": 0.062,
+      "sg_putt": -0.007,
+      "sg_total": 0.251
     }
   },
   {
@@ -1497,7 +1530,7 @@
     "tour": "PGA",
     "stats": {
       "Driving Distance": "301.2 yds||tour avg: 299 yds",
-      "Driving Accuracy": "62.5%||tour avg: 61%",
+      "Driving Accuracy": "62.4%||tour avg: 61%",
       "SG: Off the Tee": "+0.18",
       "SG: Approach": "+0.04",
       "SG: Around Green": "+0.27",
@@ -1505,49 +1538,16 @@
       "SG: Total": "+0.80"
     },
     "form": {
-      "world_ranking": 46
-    },
-    "raw": {
-      "driving_dist": 2.183,
-      "driving_acc": 0.015,
-      "sg_ott": 0.181,
-      "sg_app": 0.038,
-      "sg_arg": 0.267,
-      "sg_putt": 0.317,
-      "sg_total": 0.803
-    }
-  },
-  {
-    "id": 23602,
-    "name": "Hojgaard, Nicolai",
-    "first_name": "Nicolai",
-    "last_name": "Hojgaard",
-    "country_name": "Denmark",
-    "continent": "Europe",
-    "age": 25,
-    "amateur": false,
-    "difficulty": "top100",
-    "tour": "PGA",
-    "stats": {
-      "Driving Distance": "313.5 yds||tour avg: 299 yds",
-      "Driving Accuracy": "52.6%||tour avg: 61%",
-      "SG: Off the Tee": "-0.21",
-      "SG: Approach": "+0.19",
-      "SG: Around Green": "+0.04",
-      "SG: Putting": "-0.04",
-      "SG: Total": "-0.02"
-    },
-    "form": {
       "world_ranking": 47
     },
     "raw": {
-      "driving_dist": 14.481,
-      "driving_acc": -0.084,
-      "sg_ott": -0.206,
-      "sg_app": 0.188,
-      "sg_arg": 0.041,
-      "sg_putt": -0.041,
-      "sg_total": -0.018
+      "driving_dist": 2.176,
+      "driving_acc": 0.014,
+      "sg_ott": 0.179,
+      "sg_app": 0.035,
+      "sg_arg": 0.266,
+      "sg_putt": 0.316,
+      "sg_total": 0.797
     }
   },
   {
@@ -1563,24 +1563,24 @@
     "tour": "PGA",
     "stats": {
       "Driving Distance": "299.0 yds||tour avg: 299 yds",
-      "Driving Accuracy": "62.6%||tour avg: 61%",
+      "Driving Accuracy": "62.5%||tour avg: 61%",
       "SG: Off the Tee": "+0.13",
-      "SG: Approach": "+0.17",
+      "SG: Approach": "+0.16",
       "SG: Around Green": "+0.20",
       "SG: Putting": "-0.02",
-      "SG: Total": "+0.47"
+      "SG: Total": "+0.46"
     },
     "form": {
       "world_ranking": 48
     },
     "raw": {
-      "driving_dist": 0.027,
-      "driving_acc": 0.016,
-      "sg_ott": 0.13,
-      "sg_app": 0.165,
-      "sg_arg": 0.197,
-      "sg_putt": -0.023,
-      "sg_total": 0.468
+      "driving_dist": 0.022,
+      "driving_acc": 0.015,
+      "sg_ott": 0.128,
+      "sg_app": 0.163,
+      "sg_arg": 0.196,
+      "sg_putt": -0.024,
+      "sg_total": 0.464
     }
   },
   {
@@ -1601,52 +1601,19 @@
       "SG: Approach": "+0.46",
       "SG: Around Green": "+0.00",
       "SG: Putting": "-0.04",
-      "SG: Total": "+0.51"
+      "SG: Total": "+0.50"
     },
     "form": {
       "world_ranking": 49
     },
     "raw": {
-      "driving_dist": 0.99,
+      "driving_dist": 0.986,
       "driving_acc": 0.02,
-      "sg_ott": 0.084,
-      "sg_app": 0.459,
+      "sg_ott": 0.082,
+      "sg_app": 0.457,
       "sg_arg": 0.003,
       "sg_putt": -0.037,
-      "sg_total": 0.509
-    }
-  },
-  {
-    "id": 12965,
-    "name": "Fowler, Rickie",
-    "first_name": "Rickie",
-    "last_name": "Fowler",
-    "country_name": "United States",
-    "continent": "North America",
-    "age": 37,
-    "amateur": false,
-    "difficulty": "top100",
-    "tour": "PGA",
-    "stats": {
-      "Driving Distance": "298.1 yds||tour avg: 299 yds",
-      "Driving Accuracy": "63.9%||tour avg: 61%",
-      "SG: Off the Tee": "+0.13",
-      "SG: Approach": "+0.18",
-      "SG: Around Green": "-0.11",
-      "SG: Putting": "+0.09",
-      "SG: Total": "+0.29"
-    },
-    "form": {
-      "world_ranking": 50
-    },
-    "raw": {
-      "driving_dist": -0.933,
-      "driving_acc": 0.029,
-      "sg_ott": 0.126,
-      "sg_app": 0.185,
-      "sg_arg": -0.108,
-      "sg_putt": 0.092,
-      "sg_total": 0.295
+      "sg_total": 0.504
     }
   },
   {
@@ -1670,16 +1637,49 @@
       "SG: Total": "+0.56"
     },
     "form": {
+      "world_ranking": 50
+    },
+    "raw": {
+      "driving_dist": -0.409,
+      "driving_acc": 0.059,
+      "sg_ott": 0.422,
+      "sg_app": 0.579,
+      "sg_arg": -0.212,
+      "sg_putt": -0.234,
+      "sg_total": 0.555
+    }
+  },
+  {
+    "id": 12965,
+    "name": "Fowler, Rickie",
+    "first_name": "Rickie",
+    "last_name": "Fowler",
+    "country_name": "United States",
+    "continent": "North America",
+    "age": 37,
+    "amateur": false,
+    "difficulty": "top100",
+    "tour": "PGA",
+    "stats": {
+      "Driving Distance": "298.1 yds||tour avg: 299 yds",
+      "Driving Accuracy": "63.9%||tour avg: 61%",
+      "SG: Off the Tee": "+0.12",
+      "SG: Approach": "+0.18",
+      "SG: Around Green": "-0.11",
+      "SG: Putting": "+0.09",
+      "SG: Total": "+0.29"
+    },
+    "form": {
       "world_ranking": 51
     },
     "raw": {
-      "driving_dist": -0.401,
-      "driving_acc": 0.059,
-      "sg_ott": 0.425,
-      "sg_app": 0.582,
-      "sg_arg": -0.212,
-      "sg_putt": -0.233,
-      "sg_total": 0.563
+      "driving_dist": -0.938,
+      "driving_acc": 0.029,
+      "sg_ott": 0.124,
+      "sg_app": 0.183,
+      "sg_arg": -0.109,
+      "sg_putt": 0.091,
+      "sg_total": 0.29
     }
   },
   {
@@ -1697,7 +1697,7 @@
       "Driving Distance": "304.9 yds||tour avg: 299 yds",
       "Driving Accuracy": "59.4%||tour avg: 61%",
       "SG: Off the Tee": "+0.19",
-      "SG: Approach": "+0.13",
+      "SG: Approach": "+0.12",
       "SG: Around Green": "+0.27",
       "SG: Putting": "+0.49",
       "SG: Total": "+1.08"
@@ -1706,13 +1706,13 @@
       "world_ranking": 53
     },
     "raw": {
-      "driving_dist": 5.9,
+      "driving_dist": 5.894,
       "driving_acc": -0.016,
-      "sg_ott": 0.19,
-      "sg_app": 0.127,
-      "sg_arg": 0.273,
-      "sg_putt": 0.492,
-      "sg_total": 1.082
+      "sg_ott": 0.188,
+      "sg_app": 0.125,
+      "sg_arg": 0.272,
+      "sg_putt": 0.491,
+      "sg_total": 1.077
     }
   },
   {
@@ -1727,25 +1727,25 @@
     "difficulty": "top100",
     "tour": "LIV",
     "stats": {
-      "Driving Distance": "304.4 yds||tour avg: 299 yds",
-      "Driving Accuracy": "57.5%||tour avg: 61%",
-      "SG: Off the Tee": "+0.12",
-      "SG: Approach": "-0.04",
-      "SG: Around Green": "+0.04",
-      "SG: Putting": "+0.32",
-      "SG: Total": "+0.45"
+      "Driving Distance": "303.9 yds||tour avg: 299 yds",
+      "Driving Accuracy": "57.2%||tour avg: 61%",
+      "SG: Off the Tee": "+0.02",
+      "SG: Approach": "-0.16",
+      "SG: Around Green": "+0.01",
+      "SG: Putting": "+0.27",
+      "SG: Total": "+0.14"
     },
     "form": {
       "world_ranking": 55
     },
     "raw": {
-      "driving_dist": 5.367,
-      "driving_acc": -0.035,
-      "sg_ott": 0.124,
-      "sg_app": -0.04,
-      "sg_arg": 0.039,
-      "sg_putt": 0.322,
-      "sg_total": 0.445
+      "driving_dist": 4.911,
+      "driving_acc": -0.038,
+      "sg_ott": 0.017,
+      "sg_app": -0.161,
+      "sg_arg": 0.008,
+      "sg_putt": 0.271,
+      "sg_total": 0.136
     }
   },
   {
@@ -1769,16 +1769,16 @@
       "SG: Total": "+0.89"
     },
     "form": {
-      "world_ranking": 56
+      "world_ranking": 57
     },
     "raw": {
-      "driving_dist": 11.936,
+      "driving_dist": 11.929,
       "driving_acc": -0.023,
-      "sg_ott": 0.433,
-      "sg_app": 0.411,
-      "sg_arg": -0.074,
-      "sg_putt": 0.124,
-      "sg_total": 0.893
+      "sg_ott": 0.431,
+      "sg_app": 0.408,
+      "sg_arg": -0.075,
+      "sg_putt": 0.122,
+      "sg_total": 0.887
     }
   },
   {
@@ -1798,53 +1798,20 @@
       "SG: Off the Tee": "+0.61",
       "SG: Approach": "+0.25",
       "SG: Around Green": "+0.04",
-      "SG: Putting": "+0.07",
-      "SG: Total": "+0.97"
+      "SG: Putting": "+0.06",
+      "SG: Total": "+0.96"
     },
     "form": {
       "world_ranking": 58
     },
     "raw": {
-      "driving_dist": 11.888,
+      "driving_dist": 11.88,
       "driving_acc": -0.016,
-      "sg_ott": 0.615,
-      "sg_app": 0.25,
-      "sg_arg": 0.039,
-      "sg_putt": 0.065,
-      "sg_total": 0.969
-    }
-  },
-  {
-    "id": 20706,
-    "name": "Wallace, Matt",
-    "first_name": "Matt",
-    "last_name": "Wallace",
-    "country_name": "England",
-    "continent": "Europe",
-    "age": 36,
-    "amateur": false,
-    "difficulty": "top100",
-    "tour": "PGA",
-    "stats": {
-      "Driving Distance": "300.0 yds||tour avg: 299 yds",
-      "Driving Accuracy": "61.1%||tour avg: 61%",
-      "SG: Off the Tee": "+0.09",
-      "SG: Approach": "+0.46",
-      "SG: Around Green": "+0.23",
-      "SG: Putting": "-0.04",
-      "SG: Total": "+0.73"
-    },
-    "form": {
-      "world_ranking": 59
-    },
-    "raw": {
-      "driving_dist": 0.982,
-      "driving_acc": 0.001,
-      "sg_ott": 0.092,
-      "sg_app": 0.456,
-      "sg_arg": 0.227,
-      "sg_putt": -0.043,
-      "sg_total": 0.732
+      "sg_ott": 0.613,
+      "sg_app": 0.248,
+      "sg_arg": 0.038,
+      "sg_putt": 0.063,
+      "sg_total": 0.962
     }
   },
   {
@@ -1868,49 +1835,49 @@
       "SG: Total": "+0.19"
     },
     "form": {
-      "world_ranking": 60
+      "world_ranking": 59
     },
     "raw": {
-      "driving_dist": -1.016,
+      "driving_dist": -1.006,
       "driving_acc": 0.037,
-      "sg_ott": 0.256,
-      "sg_app": 0.219,
-      "sg_arg": -0.034,
-      "sg_putt": -0.253,
-      "sg_total": 0.188
+      "sg_ott": 0.257,
+      "sg_app": 0.221,
+      "sg_arg": -0.032,
+      "sg_putt": -0.252,
+      "sg_total": 0.194
     }
   },
   {
-    "id": 13872,
-    "name": "Bradley, Keegan",
-    "first_name": "Keegan",
-    "last_name": "Bradley",
-    "country_name": "United States",
-    "continent": "North America",
-    "age": 40,
+    "id": 20706,
+    "name": "Wallace, Matt",
+    "first_name": "Matt",
+    "last_name": "Wallace",
+    "country_name": "England",
+    "continent": "Europe",
+    "age": 36,
     "amateur": false,
     "difficulty": "top100",
     "tour": "PGA",
     "stats": {
-      "Driving Distance": "304.2 yds||tour avg: 299 yds",
-      "Driving Accuracy": "60.3%||tour avg: 61%",
-      "SG: Off the Tee": "+0.20",
-      "SG: Approach": "+0.47",
-      "SG: Around Green": "+0.15",
-      "SG: Putting": "-0.02",
-      "SG: Total": "+0.80"
+      "Driving Distance": "300.0 yds||tour avg: 299 yds",
+      "Driving Accuracy": "61.1%||tour avg: 61%",
+      "SG: Off the Tee": "+0.09",
+      "SG: Approach": "+0.46",
+      "SG: Around Green": "+0.23",
+      "SG: Putting": "-0.04",
+      "SG: Total": "+0.73"
     },
     "form": {
-      "world_ranking": 61
+      "world_ranking": 60
     },
     "raw": {
-      "driving_dist": 5.232,
-      "driving_acc": -0.007,
-      "sg_ott": 0.199,
-      "sg_app": 0.467,
-      "sg_arg": 0.147,
-      "sg_putt": -0.018,
-      "sg_total": 0.795
+      "driving_dist": 0.986,
+      "driving_acc": 0.001,
+      "sg_ott": 0.091,
+      "sg_app": 0.455,
+      "sg_arg": 0.227,
+      "sg_putt": -0.043,
+      "sg_total": 0.73
     }
   },
   {
@@ -1931,19 +1898,19 @@
       "SG: Approach": "+0.30",
       "SG: Around Green": "+0.01",
       "SG: Putting": "+0.05",
-      "SG: Total": "+1.00"
+      "SG: Total": "+0.99"
     },
     "form": {
-      "world_ranking": 62
+      "world_ranking": 61
     },
     "raw": {
-      "driving_dist": 4.19,
+      "driving_dist": 4.184,
       "driving_acc": 0.056,
-      "sg_ott": 0.64,
-      "sg_app": 0.299,
-      "sg_arg": 0.008,
-      "sg_putt": 0.05,
-      "sg_total": 0.997
+      "sg_ott": 0.637,
+      "sg_app": 0.296,
+      "sg_arg": 0.007,
+      "sg_putt": 0.049,
+      "sg_total": 0.99
     }
   },
   {
@@ -1967,16 +1934,49 @@
       "SG: Total": "+0.86"
     },
     "form": {
-      "world_ranking": 63
+      "world_ranking": 62
     },
     "raw": {
-      "driving_dist": 1.992,
+      "driving_dist": 1.994,
       "driving_acc": 0.042,
       "sg_ott": 0.348,
       "sg_app": 0.321,
       "sg_arg": 0.229,
       "sg_putt": -0.038,
-      "sg_total": 0.861
+      "sg_total": 0.86
+    }
+  },
+  {
+    "id": 13872,
+    "name": "Bradley, Keegan",
+    "first_name": "Keegan",
+    "last_name": "Bradley",
+    "country_name": "United States",
+    "continent": "North America",
+    "age": 40,
+    "amateur": false,
+    "difficulty": "top100",
+    "tour": "PGA",
+    "stats": {
+      "Driving Distance": "304.2 yds||tour avg: 299 yds",
+      "Driving Accuracy": "60.3%||tour avg: 61%",
+      "SG: Off the Tee": "+0.20",
+      "SG: Approach": "+0.47",
+      "SG: Around Green": "+0.15",
+      "SG: Putting": "-0.02",
+      "SG: Total": "+0.79"
+    },
+    "form": {
+      "world_ranking": 63
+    },
+    "raw": {
+      "driving_dist": 5.227,
+      "driving_acc": -0.007,
+      "sg_ott": 0.198,
+      "sg_app": 0.465,
+      "sg_arg": 0.146,
+      "sg_putt": -0.018,
+      "sg_total": 0.79
     }
   },
   {
@@ -1994,22 +1994,22 @@
       "Driving Distance": "296.4 yds||tour avg: 299 yds",
       "Driving Accuracy": "59.3%||tour avg: 61%",
       "SG: Off the Tee": "-0.16",
-      "SG: Approach": "+0.34",
-      "SG: Around Green": "+0.08",
+      "SG: Approach": "+0.33",
+      "SG: Around Green": "+0.07",
       "SG: Putting": "+0.47",
-      "SG: Total": "+0.72"
+      "SG: Total": "+0.71"
     },
     "form": {
       "world_ranking": 64
     },
     "raw": {
-      "driving_dist": -2.617,
+      "driving_dist": -2.619,
       "driving_acc": -0.017,
-      "sg_ott": -0.158,
-      "sg_app": 0.336,
-      "sg_arg": 0.076,
+      "sg_ott": -0.159,
+      "sg_app": 0.334,
+      "sg_arg": 0.075,
       "sg_putt": 0.465,
-      "sg_total": 0.719
+      "sg_total": 0.715
     }
   },
   {
@@ -2025,7 +2025,7 @@
     "tour": "PGA",
     "stats": {
       "Driving Distance": "298.2 yds||tour avg: 299 yds",
-      "Driving Accuracy": "64.0%||tour avg: 61%",
+      "Driving Accuracy": "64.1%||tour avg: 61%",
       "SG: Off the Tee": "+0.31",
       "SG: Approach": "-0.08",
       "SG: Around Green": "+0.27",
@@ -2036,13 +2036,13 @@
       "world_ranking": 65
     },
     "raw": {
-      "driving_dist": -0.846,
-      "driving_acc": 0.03,
-      "sg_ott": 0.307,
-      "sg_app": -0.079,
+      "driving_dist": -0.848,
+      "driving_acc": 0.031,
+      "sg_ott": 0.308,
+      "sg_app": -0.078,
       "sg_arg": 0.269,
       "sg_putt": 0.378,
-      "sg_total": 0.875
+      "sg_total": 0.877
     }
   },
   {
@@ -2059,56 +2059,23 @@
     "stats": {
       "Driving Distance": "300.1 yds||tour avg: 299 yds",
       "Driving Accuracy": "61.8%||tour avg: 61%",
-      "SG: Off the Tee": "+0.24",
-      "SG: Approach": "+0.44",
+      "SG: Off the Tee": "+0.23",
+      "SG: Approach": "+0.43",
       "SG: Around Green": "+0.11",
-      "SG: Putting": "-0.16",
-      "SG: Total": "+0.62"
+      "SG: Putting": "-0.17",
+      "SG: Total": "+0.61"
     },
     "form": {
       "world_ranking": 66
     },
     "raw": {
-      "driving_dist": 1.112,
+      "driving_dist": 1.104,
       "driving_acc": 0.008,
-      "sg_ott": 0.237,
-      "sg_app": 0.438,
-      "sg_arg": 0.111,
-      "sg_putt": -0.164,
-      "sg_total": 0.622
-    }
-  },
-  {
-    "id": 17576,
-    "name": "Conners, Corey",
-    "first_name": "Corey",
-    "last_name": "Conners",
-    "country_name": "Canada",
-    "continent": "North America",
-    "age": 34,
-    "amateur": false,
-    "difficulty": "top100",
-    "tour": "PGA",
-    "stats": {
-      "Driving Distance": "299.8 yds||tour avg: 299 yds",
-      "Driving Accuracy": "66.7%||tour avg: 61%",
-      "SG: Off the Tee": "+0.42",
-      "SG: Approach": "+0.57",
-      "SG: Around Green": "-0.08",
-      "SG: Putting": "-0.12",
-      "SG: Total": "+0.79"
-    },
-    "form": {
-      "world_ranking": 67
-    },
-    "raw": {
-      "driving_dist": 0.828,
-      "driving_acc": 0.057,
-      "sg_ott": 0.423,
-      "sg_app": 0.567,
-      "sg_arg": -0.081,
-      "sg_putt": -0.123,
-      "sg_total": 0.786
+      "sg_ott": 0.234,
+      "sg_app": 0.435,
+      "sg_arg": 0.11,
+      "sg_putt": -0.166,
+      "sg_total": 0.614
     }
   },
   {
@@ -2129,19 +2096,19 @@
       "SG: Approach": "+0.18",
       "SG: Around Green": "+0.00",
       "SG: Putting": "-0.06",
-      "SG: Total": "+0.59"
+      "SG: Total": "+0.58"
     },
     "form": {
-      "world_ranking": 69
+      "world_ranking": 68
     },
     "raw": {
-      "driving_dist": 7.482,
+      "driving_dist": 7.473,
       "driving_acc": 0.012,
-      "sg_ott": 0.464,
-      "sg_app": 0.183,
-      "sg_arg": 0.001,
-      "sg_putt": -0.059,
-      "sg_total": 0.589
+      "sg_ott": 0.461,
+      "sg_app": 0.179,
+      "sg_arg": 0.0,
+      "sg_putt": -0.061,
+      "sg_total": 0.579
     }
   },
   {
@@ -2165,16 +2132,49 @@
       "SG: Total": "+0.79"
     },
     "form": {
+      "world_ranking": 69
+    },
+    "raw": {
+      "driving_dist": 0.037,
+      "driving_acc": -0.019,
+      "sg_ott": -0.049,
+      "sg_app": 0.28,
+      "sg_arg": 0.206,
+      "sg_putt": 0.35,
+      "sg_total": 0.788
+    }
+  },
+  {
+    "id": 17576,
+    "name": "Conners, Corey",
+    "first_name": "Corey",
+    "last_name": "Conners",
+    "country_name": "Canada",
+    "continent": "North America",
+    "age": 34,
+    "amateur": false,
+    "difficulty": "top100",
+    "tour": "PGA",
+    "stats": {
+      "Driving Distance": "299.6 yds||tour avg: 299 yds",
+      "Driving Accuracy": "66.5%||tour avg: 61%",
+      "SG: Off the Tee": "+0.38",
+      "SG: Approach": "+0.51",
+      "SG: Around Green": "-0.09",
+      "SG: Putting": "-0.14",
+      "SG: Total": "+0.65"
+    },
+    "form": {
       "world_ranking": 70
     },
     "raw": {
-      "driving_dist": 0.041,
-      "driving_acc": -0.019,
-      "sg_ott": -0.047,
-      "sg_app": 0.283,
-      "sg_arg": 0.207,
-      "sg_putt": 0.352,
-      "sg_total": 0.794
+      "driving_dist": 0.65,
+      "driving_acc": 0.055,
+      "sg_ott": 0.379,
+      "sg_app": 0.509,
+      "sg_arg": -0.093,
+      "sg_putt": -0.142,
+      "sg_total": 0.654
     }
   },
   {
@@ -2201,13 +2201,13 @@
       "world_ranking": 71
     },
     "raw": {
-      "driving_dist": 10.965,
+      "driving_dist": 10.956,
       "driving_acc": -0.014,
-      "sg_ott": 0.353,
-      "sg_app": 0.209,
-      "sg_arg": -0.001,
-      "sg_putt": 0.094,
-      "sg_total": 0.654
+      "sg_ott": 0.35,
+      "sg_app": 0.206,
+      "sg_arg": -0.002,
+      "sg_putt": 0.092,
+      "sg_total": 0.646
     }
   },
   {
@@ -2224,89 +2224,23 @@
     "stats": {
       "Driving Distance": "305.2 yds||tour avg: 299 yds",
       "Driving Accuracy": "58.9%||tour avg: 61%",
-      "SG: Off the Tee": "+0.20",
-      "SG: Approach": "+0.32",
+      "SG: Off the Tee": "+0.19",
+      "SG: Approach": "+0.31",
       "SG: Around Green": "+0.09",
       "SG: Putting": "+0.18",
-      "SG: Total": "+0.78"
+      "SG: Total": "+0.77"
     },
     "form": {
       "world_ranking": 72
     },
     "raw": {
-      "driving_dist": 6.194,
+      "driving_dist": 6.181,
       "driving_acc": -0.021,
-      "sg_ott": 0.195,
-      "sg_app": 0.316,
-      "sg_arg": 0.088,
-      "sg_putt": 0.177,
-      "sg_total": 0.776
-    }
-  },
-  {
-    "id": 17606,
-    "name": "Berger, Daniel",
-    "first_name": "Daniel",
-    "last_name": "Berger",
-    "country_name": "United States",
-    "continent": "North America",
-    "age": 33,
-    "amateur": false,
-    "difficulty": "top100",
-    "tour": "PGA",
-    "stats": {
-      "Driving Distance": "301.1 yds||tour avg: 299 yds",
-      "Driving Accuracy": "63.4%||tour avg: 61%",
-      "SG: Off the Tee": "+0.15",
-      "SG: Approach": "+0.31",
-      "SG: Around Green": "-0.15",
-      "SG: Putting": "-0.22",
-      "SG: Total": "+0.08"
-    },
-    "form": {
-      "world_ranking": 73
-    },
-    "raw": {
-      "driving_dist": 2.134,
-      "driving_acc": 0.024,
-      "sg_ott": 0.154,
-      "sg_app": 0.306,
-      "sg_arg": -0.154,
-      "sg_putt": -0.223,
-      "sg_total": 0.083
-    }
-  },
-  {
-    "id": 8825,
-    "name": "Harman, Brian",
-    "first_name": "Brian",
-    "last_name": "Harman",
-    "country_name": "United States",
-    "continent": "North America",
-    "age": 39,
-    "amateur": false,
-    "difficulty": "top100",
-    "tour": "PGA",
-    "stats": {
-      "Driving Distance": "290.9 yds||tour avg: 299 yds",
-      "Driving Accuracy": "64.8%||tour avg: 61%",
-      "SG: Off the Tee": "-0.11",
-      "SG: Approach": "+0.47",
-      "SG: Around Green": "+0.16",
-      "SG: Putting": "+0.08",
-      "SG: Total": "+0.60"
-    },
-    "form": {
-      "world_ranking": 74
-    },
-    "raw": {
-      "driving_dist": -8.114,
-      "driving_acc": 0.038,
-      "sg_ott": -0.107,
-      "sg_app": 0.466,
-      "sg_arg": 0.161,
-      "sg_putt": 0.081,
-      "sg_total": 0.6
+      "sg_ott": 0.193,
+      "sg_app": 0.314,
+      "sg_arg": 0.087,
+      "sg_putt": 0.176,
+      "sg_total": 0.77
     }
   },
   {
@@ -2327,52 +2261,151 @@
       "SG: Approach": "+0.32",
       "SG: Around Green": "-0.19",
       "SG: Putting": "-0.17",
-      "SG: Total": "+0.41"
+      "SG: Total": "+0.40"
+    },
+    "form": {
+      "world_ranking": 73
+    },
+    "raw": {
+      "driving_dist": 13.269,
+      "driving_acc": -0.021,
+      "sg_ott": 0.438,
+      "sg_app": 0.318,
+      "sg_arg": -0.187,
+      "sg_putt": -0.171,
+      "sg_total": 0.398
+    }
+  },
+  {
+    "id": 17606,
+    "name": "Berger, Daniel",
+    "first_name": "Daniel",
+    "last_name": "Berger",
+    "country_name": "United States",
+    "continent": "North America",
+    "age": 33,
+    "amateur": false,
+    "difficulty": "top100",
+    "tour": "PGA",
+    "stats": {
+      "Driving Distance": "301.1 yds||tour avg: 299 yds",
+      "Driving Accuracy": "63.4%||tour avg: 61%",
+      "SG: Off the Tee": "+0.15",
+      "SG: Approach": "+0.30",
+      "SG: Around Green": "-0.15",
+      "SG: Putting": "-0.22",
+      "SG: Total": "+0.08"
+    },
+    "form": {
+      "world_ranking": 74
+    },
+    "raw": {
+      "driving_dist": 2.128,
+      "driving_acc": 0.024,
+      "sg_ott": 0.152,
+      "sg_app": 0.304,
+      "sg_arg": -0.155,
+      "sg_putt": -0.224,
+      "sg_total": 0.078
+    }
+  },
+  {
+    "id": 8825,
+    "name": "Harman, Brian",
+    "first_name": "Brian",
+    "last_name": "Harman",
+    "country_name": "United States",
+    "continent": "North America",
+    "age": 39,
+    "amateur": false,
+    "difficulty": "top100",
+    "tour": "PGA",
+    "stats": {
+      "Driving Distance": "290.9 yds||tour avg: 299 yds",
+      "Driving Accuracy": "64.8%||tour avg: 61%",
+      "SG: Off the Tee": "-0.11",
+      "SG: Approach": "+0.46",
+      "SG: Around Green": "+0.16",
+      "SG: Putting": "+0.08",
+      "SG: Total": "+0.59"
     },
     "form": {
       "world_ranking": 75
     },
     "raw": {
-      "driving_dist": 13.277,
-      "driving_acc": -0.021,
-      "sg_ott": 0.441,
-      "sg_app": 0.32,
-      "sg_arg": -0.186,
-      "sg_putt": -0.169,
-      "sg_total": 0.406
+      "driving_dist": -8.12,
+      "driving_acc": 0.038,
+      "sg_ott": -0.109,
+      "sg_app": 0.463,
+      "sg_arg": 0.16,
+      "sg_putt": 0.08,
+      "sg_total": 0.595
     }
   },
   {
-    "id": 22833,
-    "name": "Echavarria, Nico",
-    "first_name": "Nico",
-    "last_name": "Echavarria",
-    "country_name": "Colombia",
-    "continent": "South America",
-    "age": 32,
+    "id": 21362,
+    "name": "Hillier, Daniel",
+    "first_name": "Daniel",
+    "last_name": "Hillier",
+    "country_name": "New Zealand",
+    "continent": "Oceania",
+    "age": 28,
     "amateur": false,
     "difficulty": "top100",
-    "tour": "PGA",
+    "tour": "EURO",
     "stats": {
-      "Driving Distance": "293.4 yds||tour avg: 299 yds",
-      "Driving Accuracy": "61.0%||tour avg: 61%",
-      "SG: Off the Tee": "-0.27",
-      "SG: Approach": "-0.05",
-      "SG: Around Green": "-0.03",
-      "SG: Putting": "+0.25",
-      "SG: Total": "-0.10"
+      "Driving Distance": "307.4 yds||tour avg: 299 yds",
+      "Driving Accuracy": "63.8%||tour avg: 61%",
+      "SG: Off the Tee": "+0.60",
+      "SG: Approach": "+0.39",
+      "SG: Around Green": "-0.16",
+      "SG: Putting": "+0.08",
+      "SG: Total": "+0.91"
+    },
+    "form": {
+      "world_ranking": 76
+    },
+    "raw": {
+      "driving_dist": 8.369,
+      "driving_acc": 0.028,
+      "sg_ott": 0.603,
+      "sg_app": 0.394,
+      "sg_arg": -0.164,
+      "sg_putt": 0.077,
+      "sg_total": 0.91
+    }
+  },
+  {
+    "id": 28984,
+    "name": "Puig, David",
+    "first_name": "David",
+    "last_name": "Puig",
+    "country_name": "Spain",
+    "continent": "Europe",
+    "age": 24,
+    "amateur": false,
+    "difficulty": "top100",
+    "tour": "EURO",
+    "stats": {
+      "Driving Distance": "311.0 yds||tour avg: 299 yds",
+      "Driving Accuracy": "57.8%||tour avg: 61%",
+      "SG: Off the Tee": "+0.39",
+      "SG: Approach": "-0.21",
+      "SG: Around Green": "-0.07",
+      "SG: Putting": "+0.49",
+      "SG: Total": "+0.60"
     },
     "form": {
       "world_ranking": 77
     },
     "raw": {
-      "driving_dist": -5.563,
-      "driving_acc": 0.0,
-      "sg_ott": -0.274,
-      "sg_app": -0.047,
-      "sg_arg": -0.027,
-      "sg_putt": 0.253,
-      "sg_total": -0.095
+      "driving_dist": 12.008,
+      "driving_acc": -0.032,
+      "sg_ott": 0.392,
+      "sg_app": -0.206,
+      "sg_arg": -0.075,
+      "sg_putt": 0.488,
+      "sg_total": 0.6
     }
   },
   {
@@ -2390,88 +2423,55 @@
       "Driving Distance": "305.2 yds||tour avg: 299 yds",
       "Driving Accuracy": "55.0%||tour avg: 61%",
       "SG: Off the Tee": "+0.01",
-      "SG: Approach": "-0.07",
+      "SG: Approach": "-0.08",
       "SG: Around Green": "+0.13",
       "SG: Putting": "+0.47",
-      "SG: Total": "+0.54"
-    },
-    "form": {
-      "world_ranking": 78
-    },
-    "raw": {
-      "driving_dist": 6.191,
-      "driving_acc": -0.06,
-      "sg_ott": 0.007,
-      "sg_app": -0.074,
-      "sg_arg": 0.129,
-      "sg_putt": 0.474,
-      "sg_total": 0.537
-    }
-  },
-  {
-    "id": 21362,
-    "name": "Hillier, Daniel",
-    "first_name": "Daniel",
-    "last_name": "Hillier",
-    "country_name": "New Zealand",
-    "continent": "Oceania",
-    "age": 28,
-    "amateur": false,
-    "difficulty": "top100",
-    "tour": "EURO",
-    "stats": {
-      "Driving Distance": "306.9 yds||tour avg: 299 yds",
-      "Driving Accuracy": "63.5%||tour avg: 61%",
-      "SG: Off the Tee": "+0.55",
-      "SG: Approach": "+0.36",
-      "SG: Around Green": "-0.18",
-      "SG: Putting": "+0.06",
-      "SG: Total": "+0.80"
+      "SG: Total": "+0.53"
     },
     "form": {
       "world_ranking": 79
     },
     "raw": {
-      "driving_dist": 7.861,
-      "driving_acc": 0.025,
-      "sg_ott": 0.552,
-      "sg_app": 0.361,
-      "sg_arg": -0.18,
-      "sg_putt": 0.064,
-      "sg_total": 0.797
+      "driving_dist": 6.183,
+      "driving_acc": -0.06,
+      "sg_ott": 0.005,
+      "sg_app": -0.077,
+      "sg_arg": 0.128,
+      "sg_putt": 0.472,
+      "sg_total": 0.528
     }
   },
   {
-    "id": 22760,
-    "name": "Hisatsune, Ryo",
-    "first_name": "Ryo",
-    "last_name": "Hisatsune",
-    "country_name": "Japan",
-    "continent": "Asia",
-    "age": 24,
+    "id": 22833,
+    "name": "Echavarria, Nico",
+    "first_name": "Nico",
+    "last_name": "Echavarria",
+    "country_name": "Colombia",
+    "continent": "South America",
+    "age": 32,
     "amateur": false,
     "difficulty": "top100",
     "tour": "PGA",
     "stats": {
-      "Driving Distance": "301.9 yds||tour avg: 299 yds",
-      "Driving Accuracy": "63.1%||tour avg: 61%",
-      "SG: Off the Tee": "+0.33",
-      "SG: Approach": "+0.35",
-      "SG: Around Green": "-0.01",
-      "SG: Putting": "-0.12",
-      "SG: Total": "+0.54"
+      "Driving Distance": "293.4 yds||tour avg: 299 yds",
+      "Driving Accuracy": "61.0%||tour avg: 61%",
+      "SG: Off the Tee": "-0.28",
+      "SG: Approach": "-0.05",
+      "SG: Around Green": "-0.03",
+      "SG: Putting": "+0.25",
+      "SG: Total": "-0.10"
     },
     "form": {
       "world_ranking": 80
     },
     "raw": {
-      "driving_dist": 2.908,
-      "driving_acc": 0.021,
-      "sg_ott": 0.329,
-      "sg_app": 0.351,
-      "sg_arg": -0.013,
-      "sg_putt": -0.125,
-      "sg_total": 0.542
+      "driving_dist": -5.569,
+      "driving_acc": 0.0,
+      "sg_ott": -0.275,
+      "sg_app": -0.049,
+      "sg_arg": -0.028,
+      "sg_putt": 0.251,
+      "sg_total": -0.101
     }
   },
   {
@@ -2498,46 +2498,46 @@
       "world_ranking": 81
     },
     "raw": {
-      "driving_dist": 3.431,
+      "driving_dist": 3.428,
       "driving_acc": 0.017,
-      "sg_ott": 0.188,
-      "sg_app": 0.184,
+      "sg_ott": 0.186,
+      "sg_app": 0.182,
       "sg_arg": -0.006,
-      "sg_putt": 0.086,
-      "sg_total": 0.452
+      "sg_putt": 0.085,
+      "sg_total": 0.448
     }
   },
   {
-    "id": 28984,
-    "name": "Puig, David",
-    "first_name": "David",
-    "last_name": "Puig",
-    "country_name": "Spain",
-    "continent": "Europe",
+    "id": 22760,
+    "name": "Hisatsune, Ryo",
+    "first_name": "Ryo",
+    "last_name": "Hisatsune",
+    "country_name": "Japan",
+    "continent": "Asia",
     "age": 24,
     "amateur": false,
     "difficulty": "top100",
-    "tour": "EURO",
+    "tour": "PGA",
     "stats": {
-      "Driving Distance": "311.6 yds||tour avg: 299 yds",
-      "Driving Accuracy": "57.1%||tour avg: 61%",
-      "SG: Off the Tee": "+0.36",
-      "SG: Approach": "-0.24",
-      "SG: Around Green": "-0.08",
-      "SG: Putting": "+0.49",
-      "SG: Total": "+0.53"
+      "Driving Distance": "301.9 yds||tour avg: 299 yds",
+      "Driving Accuracy": "63.1%||tour avg: 61%",
+      "SG: Off the Tee": "+0.33",
+      "SG: Approach": "+0.35",
+      "SG: Around Green": "-0.01",
+      "SG: Putting": "-0.13",
+      "SG: Total": "+0.54"
     },
     "form": {
       "world_ranking": 82
     },
     "raw": {
-      "driving_dist": 12.572,
-      "driving_acc": -0.039,
-      "sg_ott": 0.358,
-      "sg_app": -0.239,
-      "sg_arg": -0.084,
-      "sg_putt": 0.493,
-      "sg_total": 0.528
+      "driving_dist": 2.901,
+      "driving_acc": 0.021,
+      "sg_ott": 0.327,
+      "sg_app": 0.348,
+      "sg_arg": -0.014,
+      "sg_putt": -0.126,
+      "sg_total": 0.536
     }
   },
   {
@@ -2554,23 +2554,23 @@
     "stats": {
       "Driving Distance": "295.4 yds||tour avg: 299 yds",
       "Driving Accuracy": "64.8%||tour avg: 61%",
-      "SG: Off the Tee": "+0.08",
+      "SG: Off the Tee": "+0.07",
       "SG: Approach": "+0.16",
       "SG: Around Green": "-0.09",
       "SG: Putting": "+0.34",
-      "SG: Total": "+0.49"
+      "SG: Total": "+0.48"
     },
     "form": {
-      "world_ranking": 84
+      "world_ranking": 83
     },
     "raw": {
-      "driving_dist": -3.564,
+      "driving_dist": -3.568,
       "driving_acc": 0.038,
-      "sg_ott": 0.077,
-      "sg_app": 0.163,
-      "sg_arg": -0.089,
-      "sg_putt": 0.336,
-      "sg_total": 0.487
+      "sg_ott": 0.075,
+      "sg_app": 0.16,
+      "sg_arg": -0.09,
+      "sg_putt": 0.335,
+      "sg_total": 0.48
     }
   },
   {
@@ -2591,19 +2591,19 @@
       "SG: Approach": "-0.04",
       "SG: Around Green": "+0.01",
       "SG: Putting": "+0.33",
-      "SG: Total": "+0.36"
+      "SG: Total": "+0.35"
     },
     "form": {
-      "world_ranking": 85
+      "world_ranking": 84
     },
     "raw": {
-      "driving_dist": 3.685,
+      "driving_dist": 3.676,
       "driving_acc": -0.02,
-      "sg_ott": 0.058,
-      "sg_app": -0.039,
-      "sg_arg": 0.011,
-      "sg_putt": 0.333,
-      "sg_total": 0.362
+      "sg_ott": 0.055,
+      "sg_app": -0.042,
+      "sg_arg": 0.01,
+      "sg_putt": 0.331,
+      "sg_total": 0.354
     }
   },
   {
@@ -2624,19 +2624,19 @@
       "SG: Approach": "+0.14",
       "SG: Around Green": "-0.01",
       "SG: Putting": "-0.06",
-      "SG: Total": "+0.27"
+      "SG: Total": "+0.26"
     },
     "form": {
-      "world_ranking": 86
+      "world_ranking": 87
     },
     "raw": {
-      "driving_dist": 5.643,
+      "driving_dist": 5.635,
       "driving_acc": -0.012,
-      "sg_ott": 0.2,
-      "sg_app": 0.138,
-      "sg_arg": -0.011,
-      "sg_putt": -0.062,
-      "sg_total": 0.265
+      "sg_ott": 0.198,
+      "sg_app": 0.136,
+      "sg_arg": -0.012,
+      "sg_putt": -0.064,
+      "sg_total": 0.258
     }
   },
   {
@@ -2653,23 +2653,23 @@
     "stats": {
       "Driving Distance": "301.5 yds||tour avg: 299 yds",
       "Driving Accuracy": "64.9%||tour avg: 61%",
-      "SG: Off the Tee": "+0.46",
+      "SG: Off the Tee": "+0.45",
       "SG: Approach": "+0.45",
       "SG: Around Green": "+0.16",
-      "SG: Putting": "+0.06",
-      "SG: Total": "+1.12"
+      "SG: Putting": "+0.05",
+      "SG: Total": "+1.11"
     },
     "form": {
       "world_ranking": 88
     },
     "raw": {
-      "driving_dist": 2.467,
+      "driving_dist": 2.46,
       "driving_acc": 0.039,
-      "sg_ott": 0.455,
-      "sg_app": 0.451,
-      "sg_arg": 0.162,
-      "sg_putt": 0.056,
-      "sg_total": 1.123
+      "sg_ott": 0.452,
+      "sg_app": 0.447,
+      "sg_arg": 0.16,
+      "sg_putt": 0.054,
+      "sg_total": 1.114
     }
   },
   {
@@ -2685,24 +2685,24 @@
     "tour": "PGA",
     "stats": {
       "Driving Distance": "305.2 yds||tour avg: 299 yds",
-      "Driving Accuracy": "60.5%||tour avg: 61%",
+      "Driving Accuracy": "60.4%||tour avg: 61%",
       "SG: Off the Tee": "+0.27",
       "SG: Approach": "+0.06",
       "SG: Around Green": "+0.11",
       "SG: Putting": "+0.20",
-      "SG: Total": "+0.65"
+      "SG: Total": "+0.64"
     },
     "form": {
       "world_ranking": 89
     },
     "raw": {
-      "driving_dist": 6.166,
-      "driving_acc": -0.005,
-      "sg_ott": 0.27,
-      "sg_app": 0.062,
-      "sg_arg": 0.114,
-      "sg_putt": 0.204,
-      "sg_total": 0.649
+      "driving_dist": 6.159,
+      "driving_acc": -0.006,
+      "sg_ott": 0.267,
+      "sg_app": 0.059,
+      "sg_arg": 0.113,
+      "sg_putt": 0.203,
+      "sg_total": 0.641
     }
   },
   {
@@ -2723,19 +2723,19 @@
       "SG: Approach": "+0.19",
       "SG: Around Green": "+0.20",
       "SG: Putting": "+0.25",
-      "SG: Total": "+0.27"
+      "SG: Total": "+0.26"
     },
     "form": {
       "world_ranking": 90
     },
     "raw": {
-      "driving_dist": -3.967,
+      "driving_dist": -3.976,
       "driving_acc": -0.022,
-      "sg_ott": -0.382,
-      "sg_app": 0.192,
-      "sg_arg": 0.202,
-      "sg_putt": 0.254,
-      "sg_total": 0.267
+      "sg_ott": -0.384,
+      "sg_app": 0.189,
+      "sg_arg": 0.201,
+      "sg_putt": 0.253,
+      "sg_total": 0.258
     }
   },
   {
@@ -2756,19 +2756,19 @@
       "SG: Approach": "+0.02",
       "SG: Around Green": "-0.11",
       "SG: Putting": "+0.28",
-      "SG: Total": "+0.09"
+      "SG: Total": "+0.08"
     },
     "form": {
       "world_ranking": 91
     },
     "raw": {
-      "driving_dist": -4.931,
+      "driving_dist": -4.939,
       "driving_acc": 0.023,
-      "sg_ott": -0.096,
-      "sg_app": 0.02,
-      "sg_arg": -0.11,
-      "sg_putt": 0.277,
-      "sg_total": 0.091
+      "sg_ott": -0.098,
+      "sg_app": 0.017,
+      "sg_arg": -0.111,
+      "sg_putt": 0.276,
+      "sg_total": 0.084
     }
   },
   {
@@ -2785,23 +2785,23 @@
     "stats": {
       "Driving Distance": "298.0 yds||tour avg: 299 yds",
       "Driving Accuracy": "61.9%||tour avg: 61%",
-      "SG: Off the Tee": "-0.04",
+      "SG: Off the Tee": "-0.05",
       "SG: Approach": "-0.28",
       "SG: Around Green": "+0.37",
-      "SG: Putting": "+0.12",
-      "SG: Total": "+0.16"
+      "SG: Putting": "+0.11",
+      "SG: Total": "+0.15"
     },
     "form": {
       "world_ranking": 93
     },
     "raw": {
-      "driving_dist": -0.991,
+      "driving_dist": -0.997,
       "driving_acc": 0.009,
-      "sg_ott": -0.044,
-      "sg_app": -0.283,
-      "sg_arg": 0.37,
-      "sg_putt": 0.115,
-      "sg_total": 0.157
+      "sg_ott": -0.046,
+      "sg_app": -0.285,
+      "sg_arg": 0.369,
+      "sg_putt": 0.114,
+      "sg_total": 0.153
     }
   },
   {
@@ -2822,19 +2822,19 @@
       "SG: Approach": "+0.69",
       "SG: Around Green": "+0.10",
       "SG: Putting": "+0.03",
-      "SG: Total": "+0.56"
+      "SG: Total": "+0.57"
     },
     "form": {
       "world_ranking": 94
     },
     "raw": {
-      "driving_dist": -3.134,
+      "driving_dist": -3.127,
       "driving_acc": -0.019,
-      "sg_ott": -0.251,
-      "sg_app": 0.691,
-      "sg_arg": 0.095,
-      "sg_putt": 0.027,
-      "sg_total": 0.562
+      "sg_ott": -0.25,
+      "sg_app": 0.694,
+      "sg_arg": 0.096,
+      "sg_putt": 0.028,
+      "sg_total": 0.568
     }
   },
   {
@@ -2852,22 +2852,22 @@
       "Driving Distance": "296.3 yds||tour avg: 299 yds",
       "Driving Accuracy": "61.9%||tour avg: 61%",
       "SG: Off the Tee": "-0.09",
-      "SG: Approach": "-0.14",
+      "SG: Approach": "-0.15",
       "SG: Around Green": "+0.13",
       "SG: Putting": "+0.38",
-      "SG: Total": "+0.28"
+      "SG: Total": "+0.27"
     },
     "form": {
       "world_ranking": 95
     },
     "raw": {
-      "driving_dist": -2.727,
+      "driving_dist": -2.736,
       "driving_acc": 0.009,
-      "sg_ott": -0.086,
-      "sg_app": -0.143,
-      "sg_arg": 0.129,
-      "sg_putt": 0.378,
-      "sg_total": 0.277
+      "sg_ott": -0.09,
+      "sg_app": -0.148,
+      "sg_arg": 0.128,
+      "sg_putt": 0.375,
+      "sg_total": 0.266
     }
   },
   {
@@ -2882,25 +2882,25 @@
     "difficulty": "top100",
     "tour": "PGA",
     "stats": {
-      "Driving Distance": "305.5 yds||tour avg: 299 yds",
+      "Driving Distance": "305.4 yds||tour avg: 299 yds",
       "Driving Accuracy": "60.4%||tour avg: 61%",
       "SG: Off the Tee": "+0.38",
       "SG: Approach": "+0.27",
       "SG: Around Green": "-0.23",
       "SG: Putting": "-0.15",
-      "SG: Total": "+0.27"
+      "SG: Total": "+0.26"
     },
     "form": {
-      "world_ranking": 96
+      "world_ranking": 97
     },
     "raw": {
-      "driving_dist": 6.455,
+      "driving_dist": 6.45,
       "driving_acc": -0.006,
-      "sg_ott": 0.379,
-      "sg_app": 0.27,
+      "sg_ott": 0.377,
+      "sg_app": 0.268,
       "sg_arg": -0.234,
-      "sg_putt": -0.147,
-      "sg_total": 0.268
+      "sg_putt": -0.149,
+      "sg_total": 0.261
     }
   },
   {
@@ -2921,52 +2921,19 @@
       "SG: Approach": "-0.09",
       "SG: Around Green": "+0.02",
       "SG: Putting": "+0.23",
-      "SG: Total": "+0.47"
+      "SG: Total": "+0.48"
     },
     "form": {
       "world_ranking": 98
     },
     "raw": {
-      "driving_dist": -4.15,
+      "driving_dist": -4.139,
       "driving_acc": 0.056,
-      "sg_ott": 0.32,
-      "sg_app": -0.092,
-      "sg_arg": 0.019,
-      "sg_putt": 0.228,
-      "sg_total": 0.475
-    }
-  },
-  {
-    "id": 14181,
-    "name": "Detry, Thomas",
-    "first_name": "Thomas",
-    "last_name": "Detry",
-    "country_name": "Belgium",
-    "continent": "Europe",
-    "age": 33,
-    "amateur": false,
-    "difficulty": "top100",
-    "tour": "EURO",
-    "stats": {
-      "Driving Distance": "303.6 yds||tour avg: 299 yds",
-      "Driving Accuracy": "59.5%||tour avg: 61%",
-      "SG: Off the Tee": "+0.01",
-      "SG: Approach": "-0.03",
-      "SG: Around Green": "-0.09",
-      "SG: Putting": "+0.45",
-      "SG: Total": "+0.35"
-    },
-    "form": {
-      "world_ranking": 99
-    },
-    "raw": {
-      "driving_dist": 4.577,
-      "driving_acc": -0.015,
-      "sg_ott": 0.006,
-      "sg_app": -0.026,
-      "sg_arg": -0.085,
-      "sg_putt": 0.453,
-      "sg_total": 0.349
+      "sg_ott": 0.321,
+      "sg_app": -0.09,
+      "sg_arg": 0.02,
+      "sg_putt": 0.229,
+      "sg_total": 0.48
     }
   },
   {
@@ -2981,25 +2948,58 @@
     "difficulty": "top100",
     "tour": "PGA",
     "stats": {
-      "Driving Distance": "298.0 yds||tour avg: 299 yds",
+      "Driving Distance": "297.9 yds||tour avg: 299 yds",
       "Driving Accuracy": "60.4%||tour avg: 61%",
-      "SG: Off the Tee": "-0.08",
-      "SG: Approach": "-0.16",
-      "SG: Around Green": "+0.18",
-      "SG: Putting": "+0.41",
-      "SG: Total": "+0.34"
+      "SG: Off the Tee": "-0.09",
+      "SG: Approach": "-0.17",
+      "SG: Around Green": "+0.17",
+      "SG: Putting": "+0.40",
+      "SG: Total": "+0.33"
+    },
+    "form": {
+      "world_ranking": 99
+    },
+    "raw": {
+      "driving_dist": -1.057,
+      "driving_acc": -0.006,
+      "sg_ott": -0.085,
+      "sg_app": -0.167,
+      "sg_arg": 0.175,
+      "sg_putt": 0.403,
+      "sg_total": 0.326
+    }
+  },
+  {
+    "id": 14181,
+    "name": "Detry, Thomas",
+    "first_name": "Thomas",
+    "last_name": "Detry",
+    "country_name": "Belgium",
+    "continent": "Europe",
+    "age": 33,
+    "amateur": false,
+    "difficulty": "top100",
+    "tour": "EURO",
+    "stats": {
+      "Driving Distance": "303.5 yds||tour avg: 299 yds",
+      "Driving Accuracy": "59.6%||tour avg: 61%",
+      "SG: Off the Tee": "+0.01",
+      "SG: Approach": "-0.03",
+      "SG: Around Green": "-0.09",
+      "SG: Putting": "+0.45",
+      "SG: Total": "+0.35"
     },
     "form": {
       "world_ranking": 100
     },
     "raw": {
-      "driving_dist": -1.049,
-      "driving_acc": -0.006,
-      "sg_ott": -0.082,
-      "sg_app": -0.163,
-      "sg_arg": 0.177,
-      "sg_putt": 0.405,
-      "sg_total": 0.336
+      "driving_dist": 4.536,
+      "driving_acc": -0.014,
+      "sg_ott": 0.006,
+      "sg_app": -0.025,
+      "sg_arg": -0.085,
+      "sg_putt": 0.453,
+      "sg_total": 0.35
     }
   },
   {
@@ -3018,54 +3018,54 @@
       "Driving Accuracy": "57.2%||tour avg: 61%",
       "SG: Off the Tee": "-0.12",
       "SG: Approach": "+0.18",
-      "SG: Around Green": "+0.01",
-      "SG: Putting": "+0.01",
+      "SG: Around Green": "+0.00",
+      "SG: Putting": "+0.00",
       "SG: Total": "+0.07"
     },
     "form": {
       "world_ranking": 101
     },
     "raw": {
-      "driving_dist": 4.295,
+      "driving_dist": 4.29,
       "driving_acc": -0.038,
-      "sg_ott": -0.121,
-      "sg_app": 0.181,
-      "sg_arg": 0.005,
-      "sg_putt": 0.005,
-      "sg_total": 0.07
+      "sg_ott": -0.122,
+      "sg_app": 0.18,
+      "sg_arg": 0.004,
+      "sg_putt": 0.004,
+      "sg_total": 0.066
     }
   },
   {
-    "id": 13126,
-    "name": "Taylor, Nick",
-    "first_name": "Nick",
-    "last_name": "Taylor",
-    "country_name": "Canada",
-    "continent": "North America",
-    "age": 38,
+    "id": 22322,
+    "name": "McKibbin, Tom",
+    "first_name": "Tom",
+    "last_name": "McKibbin",
+    "country_name": "Northern Ireland",
+    "continent": "Europe",
+    "age": 23,
     "amateur": false,
     "difficulty": "field",
-    "tour": "PGA",
+    "tour": "EURO",
     "stats": {
-      "Driving Distance": "291.2 yds||tour avg: 299 yds",
-      "Driving Accuracy": "63.8%||tour avg: 61%",
-      "SG: Off the Tee": "-0.16",
-      "SG: Approach": "-0.09",
-      "SG: Around Green": "+0.17",
-      "SG: Putting": "+0.24",
-      "SG: Total": "+0.16"
+      "Driving Distance": "303.3 yds||tour avg: 299 yds",
+      "Driving Accuracy": "63.6%||tour avg: 61%",
+      "SG: Off the Tee": "+0.42",
+      "SG: Approach": "+0.24",
+      "SG: Around Green": "+0.04",
+      "SG: Putting": "+0.15",
+      "SG: Total": "+0.85"
     },
     "form": {
-      "world_ranking": 103
+      "world_ranking": 104
     },
     "raw": {
-      "driving_dist": -7.755,
-      "driving_acc": 0.028,
-      "sg_ott": -0.163,
-      "sg_app": -0.089,
-      "sg_arg": 0.174,
-      "sg_putt": 0.241,
-      "sg_total": 0.162
+      "driving_dist": 4.277,
+      "driving_acc": 0.026,
+      "sg_ott": 0.423,
+      "sg_app": 0.237,
+      "sg_arg": 0.036,
+      "sg_putt": 0.155,
+      "sg_total": 0.851
     }
   },
   {
@@ -3086,19 +3086,52 @@
       "SG: Approach": "+0.26",
       "SG: Around Green": "+0.01",
       "SG: Putting": "-0.07",
-      "SG: Total": "+0.62"
+      "SG: Total": "+0.61"
     },
     "form": {
-      "world_ranking": 104
+      "world_ranking": 105
     },
     "raw": {
-      "driving_dist": 8.367,
+      "driving_dist": 8.359,
       "driving_acc": -0.019,
-      "sg_ott": 0.42,
-      "sg_app": 0.261,
-      "sg_arg": 0.006,
-      "sg_putt": -0.069,
-      "sg_total": 0.618
+      "sg_ott": 0.419,
+      "sg_app": 0.259,
+      "sg_arg": 0.005,
+      "sg_putt": -0.07,
+      "sg_total": 0.614
+    }
+  },
+  {
+    "id": 13126,
+    "name": "Taylor, Nick",
+    "first_name": "Nick",
+    "last_name": "Taylor",
+    "country_name": "Canada",
+    "continent": "North America",
+    "age": 38,
+    "amateur": false,
+    "difficulty": "field",
+    "tour": "PGA",
+    "stats": {
+      "Driving Distance": "291.2 yds||tour avg: 299 yds",
+      "Driving Accuracy": "63.8%||tour avg: 61%",
+      "SG: Off the Tee": "-0.17",
+      "SG: Approach": "-0.09",
+      "SG: Around Green": "+0.17",
+      "SG: Putting": "+0.24",
+      "SG: Total": "+0.16"
+    },
+    "form": {
+      "world_ranking": 106
+    },
+    "raw": {
+      "driving_dist": -7.762,
+      "driving_acc": 0.028,
+      "sg_ott": -0.166,
+      "sg_app": -0.091,
+      "sg_arg": 0.173,
+      "sg_putt": 0.24,
+      "sg_total": 0.156
     }
   },
   {
@@ -3113,25 +3146,25 @@
     "difficulty": "field",
     "tour": "PGA",
     "stats": {
-      "Driving Distance": "290.9 yds||tour avg: 299 yds",
+      "Driving Distance": "290.8 yds||tour avg: 299 yds",
       "Driving Accuracy": "60.6%||tour avg: 61%",
-      "SG: Off the Tee": "-0.35",
+      "SG: Off the Tee": "-0.36",
       "SG: Approach": "+0.21",
       "SG: Around Green": "+0.17",
       "SG: Putting": "+0.39",
-      "SG: Total": "+0.42"
+      "SG: Total": "+0.41"
     },
     "form": {
-      "world_ranking": 105
+      "world_ranking": 107
     },
     "raw": {
-      "driving_dist": -8.146,
+      "driving_dist": -8.154,
       "driving_acc": -0.004,
-      "sg_ott": -0.355,
-      "sg_app": 0.21,
-      "sg_arg": 0.171,
-      "sg_putt": 0.393,
-      "sg_total": 0.418
+      "sg_ott": -0.358,
+      "sg_app": 0.206,
+      "sg_arg": 0.169,
+      "sg_putt": 0.391,
+      "sg_total": 0.409
     }
   },
   {
@@ -3151,53 +3184,20 @@
       "SG: Off the Tee": "-0.31",
       "SG: Approach": "+0.25",
       "SG: Around Green": "+0.27",
-      "SG: Putting": "+0.31",
+      "SG: Putting": "+0.30",
       "SG: Total": "+0.51"
-    },
-    "form": {
-      "world_ranking": 107
-    },
-    "raw": {
-      "driving_dist": -8.742,
-      "driving_acc": 0.02,
-      "sg_ott": -0.308,
-      "sg_app": 0.249,
-      "sg_arg": 0.266,
-      "sg_putt": 0.306,
-      "sg_total": 0.513
-    }
-  },
-  {
-    "id": 22322,
-    "name": "McKibbin, Tom",
-    "first_name": "Tom",
-    "last_name": "McKibbin",
-    "country_name": "Northern Ireland",
-    "continent": "Europe",
-    "age": 23,
-    "amateur": false,
-    "difficulty": "field",
-    "tour": "EURO",
-    "stats": {
-      "Driving Distance": "303.1 yds||tour avg: 299 yds",
-      "Driving Accuracy": "63.2%||tour avg: 61%",
-      "SG: Off the Tee": "+0.38",
-      "SG: Approach": "+0.20",
-      "SG: Around Green": "+0.03",
-      "SG: Putting": "+0.14",
-      "SG: Total": "+0.74"
     },
     "form": {
       "world_ranking": 108
     },
     "raw": {
-      "driving_dist": 4.096,
-      "driving_acc": 0.022,
-      "sg_ott": 0.377,
-      "sg_app": 0.198,
-      "sg_arg": 0.025,
-      "sg_putt": 0.144,
-      "sg_total": 0.744
+      "driving_dist": -8.749,
+      "driving_acc": 0.02,
+      "sg_ott": -0.31,
+      "sg_app": 0.246,
+      "sg_arg": 0.265,
+      "sg_putt": 0.305,
+      "sg_total": 0.505
     }
   },
   {
@@ -3215,22 +3215,22 @@
       "Driving Distance": "305.3 yds||tour avg: 299 yds",
       "Driving Accuracy": "60.9%||tour avg: 61%",
       "SG: Off the Tee": "+0.22",
-      "SG: Approach": "+0.08",
+      "SG: Approach": "+0.07",
       "SG: Around Green": "+0.03",
       "SG: Putting": "+0.07",
-      "SG: Total": "+0.40"
+      "SG: Total": "+0.39"
     },
     "form": {
       "world_ranking": 110
     },
     "raw": {
-      "driving_dist": 6.316,
+      "driving_dist": 6.308,
       "driving_acc": -0.001,
-      "sg_ott": 0.224,
-      "sg_app": 0.076,
-      "sg_arg": 0.031,
-      "sg_putt": 0.066,
-      "sg_total": 0.397
+      "sg_ott": 0.221,
+      "sg_app": 0.072,
+      "sg_arg": 0.029,
+      "sg_putt": 0.065,
+      "sg_total": 0.387
     }
   },
   {
@@ -3247,23 +3247,23 @@
     "stats": {
       "Driving Distance": "305.9 yds||tour avg: 299 yds",
       "Driving Accuracy": "57.1%||tour avg: 61%",
-      "SG: Off the Tee": "+0.08",
+      "SG: Off the Tee": "+0.07",
       "SG: Approach": "-0.04",
       "SG: Around Green": "-0.00",
-      "SG: Putting": "+0.04",
+      "SG: Putting": "+0.03",
       "SG: Total": "+0.07"
     },
     "form": {
       "world_ranking": 111
     },
     "raw": {
-      "driving_dist": 6.942,
+      "driving_dist": 6.937,
       "driving_acc": -0.039,
-      "sg_ott": 0.077,
-      "sg_app": -0.036,
-      "sg_arg": -0.001,
-      "sg_putt": 0.035,
-      "sg_total": 0.075
+      "sg_ott": 0.075,
+      "sg_app": -0.038,
+      "sg_arg": -0.002,
+      "sg_putt": 0.034,
+      "sg_total": 0.069
     }
   },
   {
@@ -3284,118 +3284,19 @@
       "SG: Approach": "+0.19",
       "SG: Around Green": "-0.01",
       "SG: Putting": "+0.10",
-      "SG: Total": "+0.38"
+      "SG: Total": "+0.39"
     },
     "form": {
       "world_ranking": 112
     },
     "raw": {
-      "driving_dist": 9.783,
+      "driving_dist": 9.805,
       "driving_acc": -0.042,
-      "sg_ott": 0.107,
-      "sg_app": 0.188,
-      "sg_arg": -0.008,
-      "sg_putt": 0.095,
-      "sg_total": 0.382
-    }
-  },
-  {
-    "id": 12423,
-    "name": "Kirk, Chris",
-    "first_name": "Chris",
-    "last_name": "Kirk",
-    "country_name": "United States",
-    "continent": "North America",
-    "age": 41,
-    "amateur": false,
-    "difficulty": "field",
-    "tour": "PGA",
-    "stats": {
-      "Driving Distance": "297.9 yds||tour avg: 299 yds",
-      "Driving Accuracy": "61.5%||tour avg: 61%",
-      "SG: Off the Tee": "+0.01",
-      "SG: Approach": "+0.49",
-      "SG: Around Green": "+0.14",
-      "SG: Putting": "-0.25",
-      "SG: Total": "+0.39"
-    },
-    "form": {
-      "world_ranking": 113
-    },
-    "raw": {
-      "driving_dist": -1.076,
-      "driving_acc": 0.005,
-      "sg_ott": 0.006,
-      "sg_app": 0.495,
-      "sg_arg": 0.136,
-      "sg_putt": -0.251,
-      "sg_total": 0.386
-    }
-  },
-  {
-    "id": 23504,
-    "name": "Hoey, Rico",
-    "first_name": "Rico",
-    "last_name": "Hoey",
-    "country_name": "Philippines",
-    "continent": "Asia",
-    "age": 31,
-    "amateur": false,
-    "difficulty": "field",
-    "tour": "PGA",
-    "stats": {
-      "Driving Distance": "306.4 yds||tour avg: 299 yds",
-      "Driving Accuracy": "62.2%||tour avg: 61%",
-      "SG: Off the Tee": "+0.46",
-      "SG: Approach": "+0.15",
-      "SG: Around Green": "-0.09",
-      "SG: Putting": "-0.27",
-      "SG: Total": "+0.25"
-    },
-    "form": {
-      "world_ranking": 114
-    },
-    "raw": {
-      "driving_dist": 7.397,
-      "driving_acc": 0.012,
-      "sg_ott": 0.46,
-      "sg_app": 0.15,
-      "sg_arg": -0.086,
-      "sg_putt": -0.272,
-      "sg_total": 0.251
-    }
-  },
-  {
-    "id": 13764,
-    "name": "Parry, John",
-    "first_name": "John",
-    "last_name": "Parry",
-    "country_name": "England",
-    "continent": "Europe",
-    "age": 40,
-    "amateur": false,
-    "difficulty": "field",
-    "tour": "PGA",
-    "stats": {
-      "Driving Distance": "291.7 yds||tour avg: 299 yds",
-      "Driving Accuracy": "65.6%||tour avg: 61%",
-      "SG: Off the Tee": "-0.02",
-      "SG: Approach": "+0.21",
-      "SG: Around Green": "+0.09",
-      "SG: Putting": "-0.31",
-      "SG: Total": "-0.02"
-    },
-    "form": {
-      "world_ranking": 117
-    },
-    "raw": {
-      "driving_dist": -7.257,
-      "driving_acc": 0.046,
-      "sg_ott": -0.016,
-      "sg_app": 0.213,
-      "sg_arg": 0.091,
-      "sg_putt": -0.312,
-      "sg_total": -0.024
+      "sg_ott": 0.108,
+      "sg_app": 0.19,
+      "sg_arg": -0.006,
+      "sg_putt": 0.096,
+      "sg_total": 0.389
     }
   },
   {
@@ -3419,16 +3320,82 @@
       "SG: Total": "+0.59"
     },
     "form": {
-      "world_ranking": 118
+      "world_ranking": 113
     },
     "raw": {
-      "driving_dist": 3.449,
+      "driving_dist": 3.408,
       "driving_acc": 0.015,
       "sg_ott": 0.284,
       "sg_app": 0.164,
       "sg_arg": -0.068,
-      "sg_putt": 0.208,
+      "sg_putt": 0.207,
       "sg_total": 0.587
+    }
+  },
+  {
+    "id": 12423,
+    "name": "Kirk, Chris",
+    "first_name": "Chris",
+    "last_name": "Kirk",
+    "country_name": "United States",
+    "continent": "North America",
+    "age": 41,
+    "amateur": false,
+    "difficulty": "field",
+    "tour": "PGA",
+    "stats": {
+      "Driving Distance": "297.9 yds||tour avg: 299 yds",
+      "Driving Accuracy": "61.5%||tour avg: 61%",
+      "SG: Off the Tee": "+0.00",
+      "SG: Approach": "+0.49",
+      "SG: Around Green": "+0.14",
+      "SG: Putting": "-0.25",
+      "SG: Total": "+0.38"
+    },
+    "form": {
+      "world_ranking": 114
+    },
+    "raw": {
+      "driving_dist": -1.084,
+      "driving_acc": 0.005,
+      "sg_ott": 0.004,
+      "sg_app": 0.492,
+      "sg_arg": 0.135,
+      "sg_putt": -0.252,
+      "sg_total": 0.379
+    }
+  },
+  {
+    "id": 23504,
+    "name": "Hoey, Rico",
+    "first_name": "Rico",
+    "last_name": "Hoey",
+    "country_name": "Philippines",
+    "continent": "Asia",
+    "age": 31,
+    "amateur": false,
+    "difficulty": "field",
+    "tour": "PGA",
+    "stats": {
+      "Driving Distance": "306.4 yds||tour avg: 299 yds",
+      "Driving Accuracy": "62.2%||tour avg: 61%",
+      "SG: Off the Tee": "+0.46",
+      "SG: Approach": "+0.15",
+      "SG: Around Green": "-0.09",
+      "SG: Putting": "-0.27",
+      "SG: Total": "+0.24"
+    },
+    "form": {
+      "world_ranking": 116
+    },
+    "raw": {
+      "driving_dist": 7.388,
+      "driving_acc": 0.012,
+      "sg_ott": 0.457,
+      "sg_app": 0.146,
+      "sg_arg": -0.087,
+      "sg_putt": -0.274,
+      "sg_total": 0.242
     }
   },
   {
@@ -3446,22 +3413,55 @@
       "Driving Distance": "306.2 yds||tour avg: 299 yds",
       "Driving Accuracy": "60.6%||tour avg: 61%",
       "SG: Off the Tee": "+0.31",
-      "SG: Approach": "+0.08",
-      "SG: Around Green": "-0.05",
+      "SG: Approach": "+0.09",
+      "SG: Around Green": "-0.04",
       "SG: Putting": "-0.24",
-      "SG: Total": "+0.10"
+      "SG: Total": "+0.11"
     },
     "form": {
-      "world_ranking": 119
+      "world_ranking": 117
     },
     "raw": {
-      "driving_dist": 7.191,
+      "driving_dist": 7.211,
       "driving_acc": -0.004,
-      "sg_ott": 0.311,
-      "sg_app": 0.082,
-      "sg_arg": -0.047,
-      "sg_putt": -0.244,
-      "sg_total": 0.101
+      "sg_ott": 0.312,
+      "sg_app": 0.085,
+      "sg_arg": -0.045,
+      "sg_putt": -0.243,
+      "sg_total": 0.109
+    }
+  },
+  {
+    "id": 13764,
+    "name": "Parry, John",
+    "first_name": "John",
+    "last_name": "Parry",
+    "country_name": "England",
+    "continent": "Europe",
+    "age": 40,
+    "amateur": false,
+    "difficulty": "field",
+    "tour": "PGA",
+    "stats": {
+      "Driving Distance": "291.7 yds||tour avg: 299 yds",
+      "Driving Accuracy": "65.5%||tour avg: 61%",
+      "SG: Off the Tee": "-0.02",
+      "SG: Approach": "+0.21",
+      "SG: Around Green": "+0.09",
+      "SG: Putting": "-0.31",
+      "SG: Total": "-0.03"
+    },
+    "form": {
+      "world_ranking": 118
+    },
+    "raw": {
+      "driving_dist": -7.264,
+      "driving_acc": 0.045,
+      "sg_ott": -0.018,
+      "sg_app": 0.21,
+      "sg_arg": 0.09,
+      "sg_putt": -0.313,
+      "sg_total": -0.031
     }
   },
   {
@@ -3479,8 +3479,8 @@
       "Driving Distance": "292.6 yds||tour avg: 299 yds",
       "Driving Accuracy": "64.7%||tour avg: 61%",
       "SG: Off the Tee": "-0.03",
-      "SG: Approach": "-0.22",
-      "SG: Around Green": "+0.05",
+      "SG: Approach": "-0.21",
+      "SG: Around Green": "+0.06",
       "SG: Putting": "+0.04",
       "SG: Total": "-0.15"
     },
@@ -3488,46 +3488,13 @@
       "world_ranking": 121
     },
     "raw": {
-      "driving_dist": -6.404,
+      "driving_dist": -6.388,
       "driving_acc": 0.037,
-      "sg_ott": -0.031,
-      "sg_app": -0.218,
-      "sg_arg": 0.054,
-      "sg_putt": 0.043,
-      "sg_total": -0.153
-    }
-  },
-  {
-    "id": 16394,
-    "name": "Jaeger, Stephan",
-    "first_name": "Stephan",
-    "last_name": "Jaeger",
-    "country_name": "Germany",
-    "continent": "Europe",
-    "age": 37,
-    "amateur": false,
-    "difficulty": "field",
-    "tour": "PGA",
-    "stats": {
-      "Driving Distance": "302.7 yds||tour avg: 299 yds",
-      "Driving Accuracy": "52.4%||tour avg: 61%",
-      "SG: Off the Tee": "-0.49",
-      "SG: Approach": "+0.19",
-      "SG: Around Green": "+0.31",
-      "SG: Putting": "+0.27",
-      "SG: Total": "+0.29"
-    },
-    "form": {
-      "world_ranking": 122
-    },
-    "raw": {
-      "driving_dist": 3.656,
-      "driving_acc": -0.086,
-      "sg_ott": -0.491,
-      "sg_app": 0.192,
-      "sg_arg": 0.312,
-      "sg_putt": 0.274,
-      "sg_total": 0.288
+      "sg_ott": -0.029,
+      "sg_app": -0.215,
+      "sg_arg": 0.055,
+      "sg_putt": 0.044,
+      "sg_total": -0.146
     }
   },
   {
@@ -3544,23 +3511,56 @@
     "stats": {
       "Driving Distance": "305.9 yds||tour avg: 299 yds",
       "Driving Accuracy": "60.9%||tour avg: 61%",
-      "SG: Off the Tee": "+0.29",
-      "SG: Approach": "-0.01",
+      "SG: Off the Tee": "+0.31",
+      "SG: Approach": "+0.01",
       "SG: Around Green": "+0.04",
       "SG: Putting": "+0.04",
-      "SG: Total": "+0.36"
+      "SG: Total": "+0.40"
+    },
+    "form": {
+      "world_ranking": 123
+    },
+    "raw": {
+      "driving_dist": 6.945,
+      "driving_acc": -0.001,
+      "sg_ott": 0.309,
+      "sg_app": 0.009,
+      "sg_arg": 0.043,
+      "sg_putt": 0.041,
+      "sg_total": 0.402
+    }
+  },
+  {
+    "id": 16394,
+    "name": "Jaeger, Stephan",
+    "first_name": "Stephan",
+    "last_name": "Jaeger",
+    "country_name": "Germany",
+    "continent": "Europe",
+    "age": 37,
+    "amateur": false,
+    "difficulty": "field",
+    "tour": "PGA",
+    "stats": {
+      "Driving Distance": "302.6 yds||tour avg: 299 yds",
+      "Driving Accuracy": "52.4%||tour avg: 61%",
+      "SG: Off the Tee": "-0.49",
+      "SG: Approach": "+0.19",
+      "SG: Around Green": "+0.31",
+      "SG: Putting": "+0.27",
+      "SG: Total": "+0.28"
     },
     "form": {
       "world_ranking": 125
     },
     "raw": {
-      "driving_dist": 6.93,
-      "driving_acc": -0.001,
-      "sg_ott": 0.288,
-      "sg_app": -0.006,
-      "sg_arg": 0.04,
-      "sg_putt": 0.037,
-      "sg_total": 0.36
+      "driving_dist": 3.642,
+      "driving_acc": -0.086,
+      "sg_ott": -0.493,
+      "sg_app": 0.188,
+      "sg_arg": 0.311,
+      "sg_putt": 0.272,
+      "sg_total": 0.278
     }
   },
   {
@@ -3578,22 +3578,22 @@
       "Driving Distance": "277.9 yds||tour avg: 299 yds",
       "Driving Accuracy": "67.5%||tour avg: 61%",
       "SG: Off the Tee": "-0.65",
-      "SG: Approach": "+0.08",
+      "SG: Approach": "+0.07",
       "SG: Around Green": "+0.20",
       "SG: Putting": "+0.16",
-      "SG: Total": "-0.21"
+      "SG: Total": "-0.22"
     },
     "form": {
       "world_ranking": 127
     },
     "raw": {
-      "driving_dist": -21.116,
+      "driving_dist": -21.13,
       "driving_acc": 0.065,
-      "sg_ott": -0.65,
-      "sg_app": 0.076,
-      "sg_arg": 0.198,
-      "sg_putt": 0.162,
-      "sg_total": -0.213
+      "sg_ott": -0.652,
+      "sg_app": 0.074,
+      "sg_arg": 0.197,
+      "sg_putt": 0.161,
+      "sg_total": -0.221
     }
   },
   {
@@ -3613,20 +3613,20 @@
       "SG: Off the Tee": "+0.06",
       "SG: Approach": "-0.06",
       "SG: Around Green": "+0.04",
-      "SG: Putting": "-0.01",
+      "SG: Putting": "-0.02",
       "SG: Total": "+0.02"
     },
     "form": {
-      "world_ranking": 129
+      "world_ranking": 130
     },
     "raw": {
-      "driving_dist": 1.313,
+      "driving_dist": 1.305,
       "driving_acc": 0.013,
-      "sg_ott": 0.058,
-      "sg_app": -0.055,
-      "sg_arg": 0.036,
-      "sg_putt": -0.015,
-      "sg_total": 0.024
+      "sg_ott": 0.055,
+      "sg_app": -0.058,
+      "sg_arg": 0.035,
+      "sg_putt": -0.016,
+      "sg_total": 0.016
     }
   },
   {
@@ -3645,54 +3645,21 @@
       "Driving Accuracy": "64.4%||tour avg: 61%",
       "SG: Off the Tee": "-0.03",
       "SG: Approach": "+0.21",
-      "SG: Around Green": "+0.10",
+      "SG: Around Green": "+0.09",
       "SG: Putting": "-0.04",
-      "SG: Total": "+0.24"
+      "SG: Total": "+0.23"
     },
     "form": {
       "world_ranking": 136
     },
     "raw": {
-      "driving_dist": -5.922,
+      "driving_dist": -5.931,
       "driving_acc": 0.034,
-      "sg_ott": -0.03,
-      "sg_app": 0.21,
-      "sg_arg": 0.095,
-      "sg_putt": -0.04,
-      "sg_total": 0.236
-    }
-  },
-  {
-    "id": 17780,
-    "name": "Pendrith, Taylor",
-    "first_name": "Taylor",
-    "last_name": "Pendrith",
-    "country_name": "Canada",
-    "continent": "North America",
-    "age": 35,
-    "amateur": false,
-    "difficulty": "field",
-    "tour": "PGA",
-    "stats": {
-      "Driving Distance": "307.9 yds||tour avg: 299 yds",
-      "Driving Accuracy": "57.5%||tour avg: 61%",
-      "SG: Off the Tee": "+0.26",
-      "SG: Approach": "-0.03",
-      "SG: Around Green": "+0.02",
-      "SG: Putting": "-0.20",
-      "SG: Total": "+0.04"
-    },
-    "form": {
-      "world_ranking": 137
-    },
-    "raw": {
-      "driving_dist": 8.903,
-      "driving_acc": -0.035,
-      "sg_ott": 0.255,
-      "sg_app": -0.033,
-      "sg_arg": 0.023,
-      "sg_putt": -0.202,
-      "sg_total": 0.043
+      "sg_ott": -0.032,
+      "sg_app": 0.207,
+      "sg_arg": 0.094,
+      "sg_putt": -0.042,
+      "sg_total": 0.226
     }
   },
   {
@@ -3709,23 +3676,56 @@
     "stats": {
       "Driving Distance": "306.9 yds||tour avg: 299 yds",
       "Driving Accuracy": "61.4%||tour avg: 61%",
-      "SG: Off the Tee": "+0.47",
+      "SG: Off the Tee": "+0.46",
       "SG: Approach": "+0.17",
       "SG: Around Green": "-0.12",
       "SG: Putting": "+0.06",
-      "SG: Total": "+0.58"
+      "SG: Total": "+0.57"
+    },
+    "form": {
+      "world_ranking": 137
+    },
+    "raw": {
+      "driving_dist": 7.924,
+      "driving_acc": 0.004,
+      "sg_ott": 0.463,
+      "sg_app": 0.168,
+      "sg_arg": -0.124,
+      "sg_putt": 0.06,
+      "sg_total": 0.568
+    }
+  },
+  {
+    "id": 17780,
+    "name": "Pendrith, Taylor",
+    "first_name": "Taylor",
+    "last_name": "Pendrith",
+    "country_name": "Canada",
+    "continent": "North America",
+    "age": 35,
+    "amateur": false,
+    "difficulty": "field",
+    "tour": "PGA",
+    "stats": {
+      "Driving Distance": "307.9 yds||tour avg: 299 yds",
+      "Driving Accuracy": "57.5%||tour avg: 61%",
+      "SG: Off the Tee": "+0.25",
+      "SG: Approach": "-0.04",
+      "SG: Around Green": "+0.02",
+      "SG: Putting": "-0.20",
+      "SG: Total": "+0.04"
     },
     "form": {
       "world_ranking": 138
     },
     "raw": {
-      "driving_dist": 7.939,
-      "driving_acc": 0.004,
-      "sg_ott": 0.467,
-      "sg_app": 0.172,
-      "sg_arg": -0.122,
-      "sg_putt": 0.062,
-      "sg_total": 0.579
+      "driving_dist": 8.891,
+      "driving_acc": -0.035,
+      "sg_ott": 0.253,
+      "sg_app": -0.036,
+      "sg_arg": 0.022,
+      "sg_putt": -0.203,
+      "sg_total": 0.036
     }
   },
   {
@@ -3741,24 +3741,24 @@
     "tour": "PGA",
     "stats": {
       "Driving Distance": "302.5 yds||tour avg: 299 yds",
-      "Driving Accuracy": "55.5%||tour avg: 61%",
-      "SG: Off the Tee": "-0.25",
+      "Driving Accuracy": "55.4%||tour avg: 61%",
+      "SG: Off the Tee": "-0.26",
       "SG: Approach": "-0.19",
       "SG: Around Green": "+0.04",
       "SG: Putting": "+0.14",
-      "SG: Total": "-0.26"
+      "SG: Total": "-0.27"
     },
     "form": {
       "world_ranking": 139
     },
     "raw": {
-      "driving_dist": 3.537,
-      "driving_acc": -0.055,
-      "sg_ott": -0.252,
-      "sg_app": -0.189,
-      "sg_arg": 0.039,
-      "sg_putt": 0.142,
-      "sg_total": -0.26
+      "driving_dist": 3.522,
+      "driving_acc": -0.056,
+      "sg_ott": -0.255,
+      "sg_app": -0.192,
+      "sg_arg": 0.038,
+      "sg_putt": 0.14,
+      "sg_total": -0.269
     }
   },
   {
@@ -3778,20 +3778,20 @@
       "SG: Off the Tee": "+0.12",
       "SG: Approach": "+0.19",
       "SG: Around Green": "+0.09",
-      "SG: Putting": "+0.03",
-      "SG: Total": "+0.42"
+      "SG: Putting": "+0.02",
+      "SG: Total": "+0.41"
     },
     "form": {
-      "world_ranking": 142
+      "world_ranking": 143
     },
     "raw": {
-      "driving_dist": -1.197,
+      "driving_dist": -1.212,
       "driving_acc": 0.006,
-      "sg_ott": 0.121,
-      "sg_app": 0.19,
-      "sg_arg": 0.088,
-      "sg_putt": 0.025,
-      "sg_total": 0.424
+      "sg_ott": 0.118,
+      "sg_app": 0.187,
+      "sg_arg": 0.087,
+      "sg_putt": 0.023,
+      "sg_total": 0.415
     }
   },
   {
@@ -3808,23 +3808,23 @@
     "stats": {
       "Driving Distance": "297.3 yds||tour avg: 299 yds",
       "Driving Accuracy": "62.2%||tour avg: 61%",
-      "SG: Off the Tee": "-0.08",
+      "SG: Off the Tee": "-0.09",
       "SG: Approach": "-0.09",
       "SG: Around Green": "+0.14",
-      "SG: Putting": "+0.29",
-      "SG: Total": "+0.25"
+      "SG: Putting": "+0.28",
+      "SG: Total": "+0.24"
     },
     "form": {
-      "world_ranking": 143
+      "world_ranking": 144
     },
     "raw": {
-      "driving_dist": -1.681,
+      "driving_dist": -1.69,
       "driving_acc": 0.012,
-      "sg_ott": -0.084,
-      "sg_app": -0.087,
-      "sg_arg": 0.138,
-      "sg_putt": 0.286,
-      "sg_total": 0.253
+      "sg_ott": -0.087,
+      "sg_app": -0.091,
+      "sg_arg": 0.136,
+      "sg_putt": 0.283,
+      "sg_total": 0.242
     }
   },
   {
@@ -3837,27 +3837,60 @@
     "age": 23,
     "amateur": false,
     "difficulty": "field",
-    "tour": "LIV",
+    "tour": "EURO",
     "stats": {
-      "Driving Distance": "311.4 yds||tour avg: 299 yds",
+      "Driving Distance": "311.3 yds||tour avg: 299 yds",
       "Driving Accuracy": "57.0%||tour avg: 61%",
-      "SG: Off the Tee": "+0.39",
-      "SG: Approach": "-0.03",
-      "SG: Around Green": "-0.22",
-      "SG: Putting": "-0.09",
-      "SG: Total": "+0.04"
+      "SG: Off the Tee": "+0.35",
+      "SG: Approach": "-0.07",
+      "SG: Around Green": "-0.23",
+      "SG: Putting": "-0.11",
+      "SG: Total": "-0.05"
     },
     "form": {
-      "world_ranking": 145
+      "world_ranking": 146
     },
     "raw": {
-      "driving_dist": 12.386,
+      "driving_dist": 12.287,
       "driving_acc": -0.04,
-      "sg_ott": 0.385,
-      "sg_app": -0.027,
-      "sg_arg": -0.222,
-      "sg_putt": -0.094,
-      "sg_total": 0.042
+      "sg_ott": 0.354,
+      "sg_app": -0.069,
+      "sg_arg": -0.23,
+      "sg_putt": -0.109,
+      "sg_total": -0.054
+    }
+  },
+  {
+    "id": 5689,
+    "name": "Garcia, Sergio",
+    "first_name": "Sergio",
+    "last_name": "Garcia",
+    "country_name": "Spain",
+    "continent": "Europe",
+    "age": 46,
+    "amateur": false,
+    "difficulty": "field",
+    "tour": "LIV",
+    "stats": {
+      "Driving Distance": "297.8 yds||tour avg: 299 yds",
+      "Driving Accuracy": "64.8%||tour avg: 61%",
+      "SG: Off the Tee": "+0.27",
+      "SG: Approach": "+0.18",
+      "SG: Around Green": "-0.05",
+      "SG: Putting": "-0.14",
+      "SG: Total": "+0.27"
+    },
+    "form": {
+      "world_ranking": 149
+    },
+    "raw": {
+      "driving_dist": -1.194,
+      "driving_acc": 0.038,
+      "sg_ott": 0.274,
+      "sg_app": 0.182,
+      "sg_arg": -0.05,
+      "sg_putt": -0.139,
+      "sg_total": 0.266
     }
   },
   {
@@ -3873,57 +3906,24 @@
     "tour": "PGA",
     "stats": {
       "Driving Distance": "302.8 yds||tour avg: 299 yds",
-      "Driving Accuracy": "61.9%||tour avg: 61%",
+      "Driving Accuracy": "61.8%||tour avg: 61%",
       "SG: Off the Tee": "+0.30",
-      "SG: Approach": "+0.43",
-      "SG: Around Green": "-0.05",
+      "SG: Approach": "+0.42",
+      "SG: Around Green": "-0.06",
       "SG: Putting": "-0.20",
-      "SG: Total": "+0.47"
-    },
-    "form": {
-      "world_ranking": 148
-    },
-    "raw": {
-      "driving_dist": 3.761,
-      "driving_acc": 0.009,
-      "sg_ott": 0.303,
-      "sg_app": 0.426,
-      "sg_arg": -0.054,
-      "sg_putt": -0.2,
-      "sg_total": 0.475
-    }
-  },
-  {
-    "id": 5689,
-    "name": "Garcia, Sergio",
-    "first_name": "Sergio",
-    "last_name": "Garcia",
-    "country_name": "Spain",
-    "continent": "Europe",
-    "age": 46,
-    "amateur": false,
-    "difficulty": "field",
-    "tour": "LIV",
-    "stats": {
-      "Driving Distance": "297.9 yds||tour avg: 299 yds",
-      "Driving Accuracy": "64.8%||tour avg: 61%",
-      "SG: Off the Tee": "+0.27",
-      "SG: Approach": "+0.18",
-      "SG: Around Green": "-0.05",
-      "SG: Putting": "-0.14",
-      "SG: Total": "+0.27"
+      "SG: Total": "+0.46"
     },
     "form": {
       "world_ranking": 150
     },
     "raw": {
-      "driving_dist": -1.132,
-      "driving_acc": 0.038,
-      "sg_ott": 0.274,
-      "sg_app": 0.182,
-      "sg_arg": -0.05,
-      "sg_putt": -0.139,
-      "sg_total": 0.266
+      "driving_dist": 3.752,
+      "driving_acc": 0.008,
+      "sg_ott": 0.3,
+      "sg_app": 0.422,
+      "sg_arg": -0.055,
+      "sg_putt": -0.202,
+      "sg_total": 0.464
     }
   },
   {
@@ -3938,25 +3938,58 @@
     "difficulty": "field",
     "tour": "PGA",
     "stats": {
-      "Driving Distance": "294.7 yds||tour avg: 299 yds",
+      "Driving Distance": "294.6 yds||tour avg: 299 yds",
       "Driving Accuracy": "66.8%||tour avg: 61%",
-      "SG: Off the Tee": "+0.23",
+      "SG: Off the Tee": "+0.22",
       "SG: Approach": "+0.11",
       "SG: Around Green": "-0.11",
       "SG: Putting": "-0.11",
-      "SG: Total": "+0.12"
+      "SG: Total": "+0.11"
     },
     "form": {
       "world_ranking": 157
     },
     "raw": {
-      "driving_dist": -4.345,
+      "driving_dist": -4.353,
       "driving_acc": 0.058,
-      "sg_ott": 0.226,
-      "sg_app": 0.114,
-      "sg_arg": -0.11,
-      "sg_putt": -0.109,
-      "sg_total": 0.121
+      "sg_ott": 0.223,
+      "sg_app": 0.11,
+      "sg_arg": -0.111,
+      "sg_putt": -0.111,
+      "sg_total": 0.112
+    }
+  },
+  {
+    "id": 15856,
+    "name": "Smith, Cameron",
+    "first_name": "Cameron",
+    "last_name": "Smith",
+    "country_name": "Australia",
+    "continent": "Oceania",
+    "age": 33,
+    "amateur": false,
+    "difficulty": "field",
+    "tour": "LIV",
+    "stats": {
+      "Driving Distance": "294.4 yds||tour avg: 299 yds",
+      "Driving Accuracy": "56.2%||tour avg: 61%",
+      "SG: Off the Tee": "-0.53",
+      "SG: Approach": "-0.24",
+      "SG: Around Green": "+0.36",
+      "SG: Putting": "+0.50",
+      "SG: Total": "+0.07"
+    },
+    "form": {
+      "world_ranking": 163
+    },
+    "raw": {
+      "driving_dist": -4.622,
+      "driving_acc": -0.048,
+      "sg_ott": -0.534,
+      "sg_app": -0.245,
+      "sg_arg": 0.356,
+      "sg_putt": 0.498,
+      "sg_total": 0.074
     }
   },
   {
@@ -3977,52 +4010,19 @@
       "SG: Approach": "-0.38",
       "SG: Around Green": "+0.36",
       "SG: Putting": "+0.39",
-      "SG: Total": "+0.17"
+      "SG: Total": "+0.16"
     },
     "form": {
-      "world_ranking": 165
+      "world_ranking": 168
     },
     "raw": {
-      "driving_dist": 1.06,
+      "driving_dist": 1.052,
       "driving_acc": -0.042,
-      "sg_ott": -0.208,
-      "sg_app": -0.38,
-      "sg_arg": 0.365,
-      "sg_putt": 0.394,
-      "sg_total": 0.171
-    }
-  },
-  {
-    "id": 15856,
-    "name": "Smith, Cameron",
-    "first_name": "Cameron",
-    "last_name": "Smith",
-    "country_name": "Australia",
-    "continent": "Oceania",
-    "age": 33,
-    "amateur": false,
-    "difficulty": "field",
-    "tour": "LIV",
-    "stats": {
-      "Driving Distance": "294.4 yds||tour avg: 299 yds",
-      "Driving Accuracy": "55.8%||tour avg: 61%",
-      "SG: Off the Tee": "-0.56",
-      "SG: Approach": "-0.28",
-      "SG: Around Green": "+0.36",
-      "SG: Putting": "+0.50",
-      "SG: Total": "+0.02"
-    },
-    "form": {
-      "world_ranking": 171
-    },
-    "raw": {
-      "driving_dist": -4.597,
-      "driving_acc": -0.052,
-      "sg_ott": -0.563,
-      "sg_app": -0.278,
-      "sg_arg": 0.357,
-      "sg_putt": 0.503,
-      "sg_total": 0.019
+      "sg_ott": -0.211,
+      "sg_app": -0.384,
+      "sg_arg": 0.364,
+      "sg_putt": 0.392,
+      "sg_total": 0.162
     }
   },
   {
@@ -4043,19 +4043,52 @@
       "SG: Approach": "+0.01",
       "SG: Around Green": "-0.18",
       "SG: Putting": "-0.04",
-      "SG: Total": "+0.22"
+      "SG: Total": "+0.21"
     },
     "form": {
-      "world_ranking": 174
+      "world_ranking": 173
     },
     "raw": {
-      "driving_dist": 1.313,
+      "driving_dist": 1.305,
       "driving_acc": 0.047,
-      "sg_ott": 0.433,
-      "sg_app": 0.008,
-      "sg_arg": -0.184,
-      "sg_putt": -0.038,
-      "sg_total": 0.22
+      "sg_ott": 0.431,
+      "sg_app": 0.005,
+      "sg_arg": -0.185,
+      "sg_putt": -0.039,
+      "sg_total": 0.212
+    }
+  },
+  {
+    "id": 21646,
+    "name": "Ferguson, Ewen",
+    "first_name": "Ewen",
+    "last_name": "Ferguson",
+    "country_name": "Scotland",
+    "continent": "Europe",
+    "age": 30,
+    "amateur": false,
+    "difficulty": "field",
+    "tour": "EURO",
+    "stats": {
+      "Driving Distance": "295.5 yds||tour avg: 299 yds",
+      "Driving Accuracy": "68.5%||tour avg: 61%",
+      "SG: Off the Tee": "+0.45",
+      "SG: Approach": "+0.12",
+      "SG: Around Green": "-0.11",
+      "SG: Putting": "-0.15",
+      "SG: Total": "+0.31"
+    },
+    "form": {
+      "world_ranking": 179
+    },
+    "raw": {
+      "driving_dist": -3.48,
+      "driving_acc": 0.075,
+      "sg_ott": 0.45,
+      "sg_app": 0.116,
+      "sg_arg": -0.11,
+      "sg_putt": -0.146,
+      "sg_total": 0.31
     }
   },
   {
@@ -4076,19 +4109,19 @@
       "SG: Approach": "-0.10",
       "SG: Around Green": "+0.06",
       "SG: Putting": "+0.20",
-      "SG: Total": "+0.15"
+      "SG: Total": "+0.14"
     },
     "form": {
       "world_ranking": 180
     },
     "raw": {
-      "driving_dist": 7.064,
+      "driving_dist": 7.05,
       "driving_acc": -0.048,
-      "sg_ott": -0.018,
-      "sg_app": -0.095,
-      "sg_arg": 0.058,
-      "sg_putt": 0.202,
-      "sg_total": 0.147
+      "sg_ott": -0.02,
+      "sg_app": -0.098,
+      "sg_arg": 0.056,
+      "sg_putt": 0.201,
+      "sg_total": 0.138
     }
   },
   {
@@ -4106,88 +4139,22 @@
       "Driving Distance": "302.3 yds||tour avg: 299 yds",
       "Driving Accuracy": "59.8%||tour avg: 61%",
       "SG: Off the Tee": "-0.03",
-      "SG: Approach": "-0.06",
+      "SG: Approach": "-0.07",
       "SG: Around Green": "-0.08",
-      "SG: Putting": "-0.11",
-      "SG: Total": "-0.28"
-    },
-    "form": {
-      "world_ranking": 181
-    },
-    "raw": {
-      "driving_dist": 3.265,
-      "driving_acc": -0.012,
-      "sg_ott": -0.026,
-      "sg_app": -0.064,
-      "sg_arg": -0.081,
-      "sg_putt": -0.113,
-      "sg_total": -0.285
-    }
-  },
-  {
-    "id": 21646,
-    "name": "Ferguson, Ewen",
-    "first_name": "Ewen",
-    "last_name": "Ferguson",
-    "country_name": "Scotland",
-    "continent": "Europe",
-    "age": 30,
-    "amateur": false,
-    "difficulty": "field",
-    "tour": "EURO",
-    "stats": {
-      "Driving Distance": "295.5 yds||tour avg: 299 yds",
-      "Driving Accuracy": "68.5%||tour avg: 61%",
-      "SG: Off the Tee": "+0.45",
-      "SG: Approach": "+0.11",
-      "SG: Around Green": "-0.11",
-      "SG: Putting": "-0.15",
-      "SG: Total": "+0.30"
+      "SG: Putting": "-0.12",
+      "SG: Total": "-0.29"
     },
     "form": {
       "world_ranking": 182
     },
     "raw": {
-      "driving_dist": -3.501,
-      "driving_acc": 0.075,
-      "sg_ott": 0.448,
-      "sg_app": 0.114,
-      "sg_arg": -0.111,
-      "sg_putt": -0.147,
-      "sg_total": 0.303
-    }
-  },
-  {
-    "id": 22002,
-    "name": "Dumont De Chassart, Adrien",
-    "first_name": "Adrien",
-    "last_name": "Dumont De Chassart",
-    "country_name": "Belgium",
-    "continent": "Europe",
-    "age": 26,
-    "amateur": false,
-    "difficulty": "field",
-    "tour": "PGA",
-    "stats": {
-      "Driving Distance": "305.0 yds||tour avg: 299 yds",
-      "Driving Accuracy": "52.0%||tour avg: 61%",
-      "SG: Off the Tee": "-0.42",
-      "SG: Approach": "-0.13",
-      "SG: Around Green": "+0.21",
-      "SG: Putting": "+0.46",
-      "SG: Total": "+0.13"
-    },
-    "form": {
-      "world_ranking": 187
-    },
-    "raw": {
-      "driving_dist": 6.008,
-      "driving_acc": -0.09,
-      "sg_ott": -0.417,
-      "sg_app": -0.128,
-      "sg_arg": 0.21,
-      "sg_putt": 0.463,
-      "sg_total": 0.128
+      "driving_dist": 3.254,
+      "driving_acc": -0.012,
+      "sg_ott": -0.03,
+      "sg_app": -0.068,
+      "sg_arg": -0.082,
+      "sg_putt": -0.115,
+      "sg_total": -0.295
     }
   },
   {
@@ -4211,16 +4178,49 @@
       "SG: Total": "-0.71"
     },
     "form": {
-      "world_ranking": 188
+      "world_ranking": 186
     },
     "raw": {
-      "driving_dist": -1.881,
+      "driving_dist": -1.876,
       "driving_acc": -0.01,
       "sg_ott": -0.311,
       "sg_app": -0.199,
       "sg_arg": -0.056,
       "sg_putt": -0.145,
       "sg_total": -0.711
+    }
+  },
+  {
+    "id": 22002,
+    "name": "Dumont De Chassart, Adrien",
+    "first_name": "Adrien",
+    "last_name": "Dumont De Chassart",
+    "country_name": "Belgium",
+    "continent": "Europe",
+    "age": 26,
+    "amateur": false,
+    "difficulty": "field",
+    "tour": "PGA",
+    "stats": {
+      "Driving Distance": "305.0 yds||tour avg: 299 yds",
+      "Driving Accuracy": "52.0%||tour avg: 61%",
+      "SG: Off the Tee": "-0.42",
+      "SG: Approach": "-0.13",
+      "SG: Around Green": "+0.21",
+      "SG: Putting": "+0.46",
+      "SG: Total": "+0.12"
+    },
+    "form": {
+      "world_ranking": 189
+    },
+    "raw": {
+      "driving_dist": 5.999,
+      "driving_acc": -0.09,
+      "sg_ott": -0.419,
+      "sg_app": -0.132,
+      "sg_arg": 0.209,
+      "sg_putt": 0.461,
+      "sg_total": 0.119
     }
   },
   {
@@ -4236,7 +4236,7 @@
     "tour": "PGA",
     "stats": {
       "Driving Distance": "305.9 yds||tour avg: 299 yds",
-      "Driving Accuracy": "56.4%||tour avg: 61%",
+      "Driving Accuracy": "56.3%||tour avg: 61%",
       "SG: Off the Tee": "+0.04",
       "SG: Approach": "+0.01",
       "SG: Around Green": "+0.18",
@@ -4244,16 +4244,16 @@
       "SG: Total": "-0.04"
     },
     "form": {
-      "world_ranking": 197
+      "world_ranking": 202
     },
     "raw": {
-      "driving_dist": 6.922,
-      "driving_acc": -0.046,
-      "sg_ott": 0.045,
-      "sg_app": 0.01,
-      "sg_arg": 0.182,
-      "sg_putt": -0.275,
-      "sg_total": -0.037
+      "driving_dist": 6.914,
+      "driving_acc": -0.047,
+      "sg_ott": 0.043,
+      "sg_app": 0.007,
+      "sg_arg": 0.181,
+      "sg_putt": -0.276,
+      "sg_total": -0.045
     }
   },
   {
@@ -4277,16 +4277,16 @@
       "SG: Total": "-0.04"
     },
     "form": {
-      "world_ranking": 212
+      "world_ranking": 218
     },
     "raw": {
-      "driving_dist": 1.46,
+      "driving_dist": 1.464,
       "driving_acc": -0.021,
-      "sg_ott": -0.096,
-      "sg_app": -0.03,
+      "sg_ott": -0.097,
+      "sg_app": -0.031,
       "sg_arg": 0.043,
       "sg_putt": 0.042,
-      "sg_total": -0.04
+      "sg_total": -0.043
     }
   },
   {
@@ -4301,8 +4301,8 @@
     "difficulty": "field",
     "tour": "LIV",
     "stats": {
-      "Driving Distance": "313.5 yds||tour avg: 299 yds",
-      "Driving Accuracy": "54.7%||tour avg: 61%",
+      "Driving Distance": "313.4 yds||tour avg: 299 yds",
+      "Driving Accuracy": "54.8%||tour avg: 61%",
       "SG: Off the Tee": "+0.35",
       "SG: Approach": "+0.11",
       "SG: Around Green": "+0.02",
@@ -4310,16 +4310,49 @@
       "SG: Total": "+0.31"
     },
     "form": {
-      "world_ranking": 218
+      "world_ranking": 221
     },
     "raw": {
-      "driving_dist": 14.464,
-      "driving_acc": -0.063,
-      "sg_ott": 0.348,
-      "sg_app": 0.111,
+      "driving_dist": 14.378,
+      "driving_acc": -0.062,
+      "sg_ott": 0.347,
+      "sg_app": 0.11,
       "sg_arg": 0.02,
-      "sg_putt": -0.17,
-      "sg_total": 0.308
+      "sg_putt": -0.171,
+      "sg_total": 0.306
+    }
+  },
+  {
+    "id": 14735,
+    "name": "Ortiz, Carlos",
+    "first_name": "Carlos",
+    "last_name": "Ortiz",
+    "country_name": "Mexico",
+    "continent": "North America",
+    "age": 35,
+    "amateur": false,
+    "difficulty": "field",
+    "tour": "LIV",
+    "stats": {
+      "Driving Distance": "303.4 yds||tour avg: 299 yds",
+      "Driving Accuracy": "60.0%||tour avg: 61%",
+      "SG: Off the Tee": "+0.15",
+      "SG: Approach": "-0.06",
+      "SG: Around Green": "-0.02",
+      "SG: Putting": "-0.14",
+      "SG: Total": "-0.07"
+    },
+    "form": {
+      "world_ranking": 222
+    },
+    "raw": {
+      "driving_dist": 4.361,
+      "driving_acc": -0.01,
+      "sg_ott": 0.155,
+      "sg_app": -0.06,
+      "sg_arg": -0.018,
+      "sg_putt": -0.142,
+      "sg_total": -0.065
     }
   },
   {
@@ -4340,19 +4373,19 @@
       "SG: Approach": "-0.04",
       "SG: Around Green": "+0.11",
       "SG: Putting": "-0.26",
-      "SG: Total": "-0.67"
+      "SG: Total": "-0.66"
     },
     "form": {
-      "world_ranking": 220
+      "world_ranking": 223
     },
     "raw": {
-      "driving_dist": -3.323,
+      "driving_dist": -3.302,
       "driving_acc": -0.033,
-      "sg_ott": -0.473,
-      "sg_app": -0.045,
-      "sg_arg": 0.11,
-      "sg_putt": -0.259,
-      "sg_total": -0.667
+      "sg_ott": -0.471,
+      "sg_app": -0.042,
+      "sg_arg": 0.111,
+      "sg_putt": -0.258,
+      "sg_total": -0.66
     }
   }
 ]

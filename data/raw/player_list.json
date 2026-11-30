@@ -441,7 +441,7 @@
     "player_name": "An, Seonghyeon"
   },
   {
-    "amateur": 1,
+    "amateur": 0,
     "country": "India",
     "country_code": "IND",
     "dg_id": 32006,
@@ -795,7 +795,7 @@
     "country": "Australia",
     "country_code": "AUS",
     "dg_id": 29109,
-    "player_name": "Aylen, Lachlan"
+    "player_name": "Aylen, Lachie"
   },
   {
     "amateur": 0,
@@ -10378,7 +10378,7 @@
     "country": "Australia",
     "country_code": "AUS",
     "dg_id": 31745,
-    "player_name": "Ion, Zach"
+    "player_name": "Ion, Zachary"
   },
   {
     "amateur": 0,
