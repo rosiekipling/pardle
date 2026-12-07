@@ -386,6 +386,13 @@
   },
   {
     "amateur": 0,
+    "country": "Mexico",
+    "country_code": "MEX",
+    "dg_id": 31057,
+    "player_name": "Alonso, Alejandro"
+  },
+  {
+    "amateur": 0,
     "country": "Chile",
     "country_code": "CHI",
     "dg_id": 12547,
@@ -945,7 +952,7 @@
     "player_name": "Baker, Chris"
   },
   {
-    "amateur": 1,
+    "amateur": 0,
     "country": "England",
     "country_code": "ENG",
     "dg_id": 35762,
@@ -1664,6 +1671,13 @@
     "country_code": "USA",
     "dg_id": 32516,
     "player_name": "Bienz, Nick"
+  },
+  {
+    "amateur": 0,
+    "country": "United States",
+    "country_code": "USA",
+    "dg_id": 15329,
+    "player_name": "Bigley, Bryan"
   },
   {
     "amateur": 1,
@@ -3318,6 +3332,13 @@
     "player_name": "Chan, Lorens"
   },
   {
+    "amateur": 1,
+    "country": "United States",
+    "country_code": "USA",
+    "dg_id": 30032168,
+    "player_name": "Chandler, Jackson"
+  },
+  {
     "amateur": 0,
     "country": "United States",
     "country_code": "USA",
@@ -3344,6 +3365,13 @@
     "country_code": "KOR",
     "dg_id": 23565,
     "player_name": "Chang, Heemin"
+  },
+  {
+    "amateur": 0,
+    "country": "China",
+    "country_code": "CHN",
+    "dg_id": 35546,
+    "player_name": "Chang, Paul"
   },
   {
     "amateur": 0,
@@ -5435,6 +5463,13 @@
     "amateur": 0,
     "country": "South Africa",
     "country_code": "RSA",
+    "dg_id": 27296,
+    "player_name": "Du Plooy, Simon"
+  },
+  {
+    "amateur": 0,
+    "country": "South Africa",
+    "country_code": "RSA",
     "dg_id": 21203,
     "player_name": "Du Preez, James Hart"
   },
@@ -6091,6 +6126,13 @@
   },
   {
     "amateur": 0,
+    "country": "United States",
+    "country_code": "USA",
+    "dg_id": 35539,
+    "player_name": "Evans, Ethan"
+  },
+  {
+    "amateur": 0,
     "country": "England",
     "country_code": "ENG",
     "dg_id": 28834,
@@ -6158,6 +6200,13 @@
     "country_code": "AUS",
     "dg_id": 16018,
     "player_name": "Fairfax, Gavin"
+  },
+  {
+    "amateur": 0,
+    "country": "United States",
+    "country_code": "USA",
+    "dg_id": 35540,
+    "player_name": "Falleur, Mesa"
   },
   {
     "amateur": 0,
@@ -6459,6 +6508,13 @@
     "country_code": "USA",
     "dg_id": 11676,
     "player_name": "Finau, Tony"
+  },
+  {
+    "amateur": 0,
+    "country": "England",
+    "country_code": "ENG",
+    "dg_id": 22575,
+    "player_name": "Finch, Peter"
   },
   {
     "amateur": 0,
@@ -9373,17 +9429,17 @@
     "player_name": "Hill, Calum"
   },
   {
-    "amateur": 0,
-    "country": "England",
-    "country_code": "ENG",
-    "dg_id": 24065,
-    "player_name": "Hill, Josh"
-  },
-  {
     "amateur": 1,
     "country": "Northern Ireland",
     "country_code": "NIR",
     "dg_id": 27001,
+    "player_name": "Hill, Josh"
+  },
+  {
+    "amateur": 0,
+    "country": "England",
+    "country_code": "ENG",
+    "dg_id": 24065,
     "player_name": "Hill, Josh"
   },
   {
@@ -10897,6 +10953,13 @@
     "country_code": "SWE",
     "dg_id": 1805,
     "player_name": "Johnson, Richard S."
+  },
+  {
+    "amateur": 0,
+    "country": "South Africa",
+    "country_code": "RSA",
+    "dg_id": 27944,
+    "player_name": "Johnson, Shaydon"
   },
   {
     "amateur": 0,
@@ -13308,16 +13371,16 @@
   },
   {
     "amateur": 0,
-    "country": "New Zealand",
-    "country_code": "NZL",
-    "dg_id": 5311,
+    "country": "Canada",
+    "country_code": "CAN",
+    "dg_id": 12413,
     "player_name": "Lee, Richard"
   },
   {
     "amateur": 0,
-    "country": "Canada",
-    "country_code": "CAN",
-    "dg_id": 12413,
+    "country": "New Zealand",
+    "country_code": "NZL",
+    "dg_id": 5311,
     "player_name": "Lee, Richard"
   },
   {
@@ -14070,6 +14133,13 @@
     "player_name": "Love, Sam"
   },
   {
+    "amateur": 1,
+    "country": "United States",
+    "country_code": "USA",
+    "dg_id": 30031936,
+    "player_name": "Love, William"
+  },
+  {
     "amateur": 0,
     "country": "United States",
     "country_code": "USA",
@@ -14446,6 +14516,13 @@
     "country_code": "USA",
     "dg_id": 13756,
     "player_name": "Main, Gregor"
+  },
+  {
+    "amateur": 0,
+    "country": "South Africa",
+    "country_code": "RSA",
+    "dg_id": 34710,
+    "player_name": "Makama, Vuyisani"
   },
   {
     "amateur": 1,
@@ -15834,6 +15911,13 @@
     "player_name": "Mjaaseth, Michael"
   },
   {
+    "amateur": 0,
+    "country": "South Africa",
+    "country_code": "RSA",
+    "dg_id": 32476,
+    "player_name": "Mkhize, Khanya"
+  },
+  {
     "amateur": 1,
     "country": "United States",
     "country_code": "USA",
@@ -16196,6 +16280,13 @@
     "country_code": "BRN",
     "dg_id": 31826,
     "player_name": "Mubarak, Fahad"
+  },
+  {
+    "amateur": 1,
+    "country": "Australia",
+    "country_code": "AUS",
+    "dg_id": 33036,
+    "player_name": "Mudadana, Kayun"
   },
   {
     "amateur": 0,
@@ -18390,6 +18481,13 @@
   },
   {
     "amateur": 0,
+    "country": "South Africa",
+    "country_code": "RSA",
+    "dg_id": 32583,
+    "player_name": "Potgieter, Malan"
+  },
+  {
+    "amateur": 0,
     "country": "United States",
     "country_code": "USA",
     "dg_id": 8769,
@@ -20462,6 +20560,13 @@
   },
   {
     "amateur": 0,
+    "country": "Australia",
+    "country_code": "AUS",
+    "dg_id": 36284,
+    "player_name": "Serhan, Joseph"
+  },
+  {
+    "amateur": 0,
     "country": "Spain",
     "country_code": "ESP",
     "dg_id": 29822,
@@ -22093,6 +22198,13 @@
   },
   {
     "amateur": 0,
+    "country": "Sweden",
+    "country_code": "SWE",
+    "dg_id": 28289,
+    "player_name": "Svard, Daniel"
+  },
+  {
+    "amateur": 0,
     "country": "Canada",
     "country_code": "CAN",
     "dg_id": 13997,
@@ -22937,6 +23049,13 @@
     "country_code": "USA",
     "dg_id": 18239,
     "player_name": "Truslow, Austen"
+  },
+  {
+    "amateur": 0,
+    "country": "United States",
+    "country_code": "USA",
+    "dg_id": 35913,
+    "player_name": "Tseng, Ethan"
   },
   {
     "amateur": 0,
