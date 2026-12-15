@@ -3340,6 +3340,13 @@
   },
   {
     "amateur": 0,
+    "country": "unknown",
+    "country_code": "unknown",
+    "dg_id": 10065554,
+    "player_name": "Chandler, Jackson"
+  },
+  {
+    "amateur": 0,
     "country": "United States",
     "country_code": "USA",
     "dg_id": 31212,
@@ -5573,16 +5580,16 @@
   },
   {
     "amateur": 0,
-    "country": "Australia",
-    "country_code": "AUS",
-    "dg_id": 24191,
+    "country": "United States",
+    "country_code": "USA",
+    "dg_id": 18187,
     "player_name": "Duncan, Tyler"
   },
   {
     "amateur": 0,
-    "country": "United States",
-    "country_code": "USA",
-    "dg_id": 18187,
+    "country": "Australia",
+    "country_code": "AUS",
+    "dg_id": 24191,
     "player_name": "Duncan, Tyler"
   },
   {
@@ -12978,7 +12985,7 @@
     "player_name": "Lanting, Ben"
   },
   {
-    "amateur": 1,
+    "amateur": 0,
     "country": "Thailand",
     "country_code": "THA",
     "dg_id": 27019,
@@ -13371,16 +13378,16 @@
   },
   {
     "amateur": 0,
-    "country": "Canada",
-    "country_code": "CAN",
-    "dg_id": 12413,
+    "country": "New Zealand",
+    "country_code": "NZL",
+    "dg_id": 5311,
     "player_name": "Lee, Richard"
   },
   {
     "amateur": 0,
-    "country": "New Zealand",
-    "country_code": "NZL",
-    "dg_id": 5311,
+    "country": "Canada",
+    "country_code": "CAN",
+    "dg_id": 12413,
     "player_name": "Lee, Richard"
   },
   {
@@ -14131,6 +14138,13 @@
     "country_code": "USA",
     "dg_id": 18632,
     "player_name": "Love, Sam"
+  },
+  {
+    "amateur": 0,
+    "country": "unknown",
+    "country_code": "unknown",
+    "dg_id": 10069328,
+    "player_name": "Love, William"
   },
   {
     "amateur": 1,
@@ -16282,7 +16296,7 @@
     "player_name": "Mubarak, Fahad"
   },
   {
-    "amateur": 1,
+    "amateur": 0,
     "country": "Australia",
     "country_code": "AUS",
     "dg_id": 33036,
@@ -16541,7 +16555,7 @@
     "player_name": "Nagasaki, Koshin"
   },
   {
-    "amateur": 1,
+    "amateur": 0,
     "country": "Japan",
     "country_code": "JPN",
     "dg_id": 32081,
@@ -20517,7 +20531,7 @@
     "player_name": "Sekulic, Max"
   },
   {
-    "amateur": 1,
+    "amateur": 0,
     "country": "England",
     "country_code": "ENG",
     "dg_id": 30554,
@@ -20970,6 +20984,13 @@
     "country_code": "USA",
     "dg_id": 31189,
     "player_name": "Simmons, Isaac"
+  },
+  {
+    "amateur": 0,
+    "country": "unknown",
+    "country_code": "unknown",
+    "dg_id": 10063487,
+    "player_name": "Simon, Ian"
   },
   {
     "amateur": 0,
@@ -22344,7 +22365,7 @@
     "player_name": "Takeyasu, Shunya"
   },
   {
-    "amateur": 1,
+    "amateur": 0,
     "country": "Australia",
     "country_code": "AUS",
     "dg_id": 28035,
