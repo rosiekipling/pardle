@@ -363,39 +363,6 @@
     }
   },
   {
-    "id": 14578,
-    "name": "Henley, Russell",
-    "first_name": "Russell",
-    "last_name": "Henley",
-    "country_name": "United States",
-    "continent": "North America",
-    "age": 37,
-    "amateur": false,
-    "difficulty": "top40",
-    "tour": "PGA",
-    "stats": {
-      "Driving Distance": "288.7 yds||tour avg: 299 yds",
-      "Driving Accuracy": "73.2%||tour avg: 61%",
-      "SG: Off the Tee": "+0.36",
-      "SG: Approach": "+0.41",
-      "SG: Around Green": "+0.11",
-      "SG: Putting": "+0.41",
-      "SG: Total": "+1.28"
-    },
-    "form": {
-      "world_ranking": 12
-    },
-    "raw": {
-      "driving_dist": -10.314,
-      "driving_acc": 0.122,
-      "sg_ott": 0.364,
-      "sg_app": 0.406,
-      "sg_arg": 0.107,
-      "sg_putt": 0.405,
-      "sg_total": 1.282
-    }
-  },
-  {
     "id": 14609,
     "name": "Kim, Si Woo",
     "first_name": "Si Woo",
@@ -416,7 +383,7 @@
       "SG: Total": "+1.61"
     },
     "form": {
-      "world_ranking": 13
+      "world_ranking": 12
     },
     "raw": {
       "driving_dist": -2.556,
@@ -426,6 +393,39 @@
       "sg_arg": 0.218,
       "sg_putt": 0.029,
       "sg_total": 1.613
+    }
+  },
+  {
+    "id": 14578,
+    "name": "Henley, Russell",
+    "first_name": "Russell",
+    "last_name": "Henley",
+    "country_name": "United States",
+    "continent": "North America",
+    "age": 37,
+    "amateur": false,
+    "difficulty": "top40",
+    "tour": "PGA",
+    "stats": {
+      "Driving Distance": "288.7 yds||tour avg: 299 yds",
+      "Driving Accuracy": "73.2%||tour avg: 61%",
+      "SG: Off the Tee": "+0.36",
+      "SG: Approach": "+0.41",
+      "SG: Around Green": "+0.11",
+      "SG: Putting": "+0.41",
+      "SG: Total": "+1.28"
+    },
+    "form": {
+      "world_ranking": 13
+    },
+    "raw": {
+      "driving_dist": -10.314,
+      "driving_acc": 0.122,
+      "sg_ott": 0.364,
+      "sg_app": 0.406,
+      "sg_arg": 0.107,
+      "sg_putt": 0.405,
+      "sg_total": 1.282
     }
   },
   {
@@ -759,39 +759,6 @@
     }
   },
   {
-    "id": 11889,
-    "name": "Fox, Ryan",
-    "first_name": "Ryan",
-    "last_name": "Fox",
-    "country_name": "New Zealand",
-    "continent": "Oceania",
-    "age": 39,
-    "amateur": false,
-    "difficulty": "top40",
-    "tour": "PGA",
-    "stats": {
-      "Driving Distance": "304.8 yds||tour avg: 299 yds",
-      "Driving Accuracy": "57.1%||tour avg: 61%",
-      "SG: Off the Tee": "+0.12",
-      "SG: Approach": "+0.32",
-      "SG: Around Green": "-0.02",
-      "SG: Putting": "+0.10",
-      "SG: Total": "+0.52"
-    },
-    "form": {
-      "world_ranking": 24
-    },
-    "raw": {
-      "driving_dist": 5.839,
-      "driving_acc": -0.039,
-      "sg_ott": 0.125,
-      "sg_app": 0.324,
-      "sg_arg": -0.024,
-      "sg_putt": 0.099,
-      "sg_total": 0.524
-    }
-  },
-  {
     "id": 18079,
     "name": "Niemann, Joaquin",
     "first_name": "Joaquin",
@@ -812,7 +779,7 @@
       "SG: Total": "+1.52"
     },
     "form": {
-      "world_ranking": 25
+      "world_ranking": 24
     },
     "raw": {
       "driving_dist": 12.242,
@@ -822,6 +789,39 @@
       "sg_arg": 0.004,
       "sg_putt": 0.06,
       "sg_total": 1.517
+    }
+  },
+  {
+    "id": 11889,
+    "name": "Fox, Ryan",
+    "first_name": "Ryan",
+    "last_name": "Fox",
+    "country_name": "New Zealand",
+    "continent": "Oceania",
+    "age": 39,
+    "amateur": false,
+    "difficulty": "top40",
+    "tour": "PGA",
+    "stats": {
+      "Driving Distance": "304.8 yds||tour avg: 299 yds",
+      "Driving Accuracy": "57.1%||tour avg: 61%",
+      "SG: Off the Tee": "+0.12",
+      "SG: Approach": "+0.32",
+      "SG: Around Green": "-0.02",
+      "SG: Putting": "+0.10",
+      "SG: Total": "+0.52"
+    },
+    "form": {
+      "world_ranking": 25
+    },
+    "raw": {
+      "driving_dist": 5.839,
+      "driving_acc": -0.039,
+      "sg_ott": 0.125,
+      "sg_app": 0.324,
+      "sg_arg": -0.024,
+      "sg_putt": 0.099,
+      "sg_total": 0.524
     }
   },
   {
@@ -1518,39 +1518,6 @@
     }
   },
   {
-    "id": 14577,
-    "name": "English, Harris",
-    "first_name": "Harris",
-    "last_name": "English",
-    "country_name": "United States",
-    "continent": "North America",
-    "age": 37,
-    "amateur": false,
-    "difficulty": "top100",
-    "tour": "PGA",
-    "stats": {
-      "Driving Distance": "301.1 yds||tour avg: 299 yds",
-      "Driving Accuracy": "62.4%||tour avg: 61%",
-      "SG: Off the Tee": "+0.17",
-      "SG: Approach": "+0.03",
-      "SG: Around Green": "+0.26",
-      "SG: Putting": "+0.32",
-      "SG: Total": "+0.78"
-    },
-    "form": {
-      "world_ranking": 47
-    },
-    "raw": {
-      "driving_dist": 2.114,
-      "driving_acc": 0.014,
-      "sg_ott": 0.169,
-      "sg_app": 0.031,
-      "sg_arg": 0.261,
-      "sg_putt": 0.316,
-      "sg_total": 0.777
-    }
-  },
-  {
     "id": 14502,
     "name": "Cauley, Bud",
     "first_name": "Bud",
@@ -1571,7 +1538,7 @@
       "SG: Total": "+0.44"
     },
     "form": {
-      "world_ranking": 48
+      "world_ranking": 47
     },
     "raw": {
       "driving_dist": -0.047,
@@ -1604,7 +1571,7 @@
       "SG: Total": "+0.72"
     },
     "form": {
-      "world_ranking": 49
+      "world_ranking": 48
     },
     "raw": {
       "driving_dist": 11.22,
@@ -1637,7 +1604,7 @@
       "SG: Total": "+0.54"
     },
     "form": {
-      "world_ranking": 50
+      "world_ranking": 49
     },
     "raw": {
       "driving_dist": -0.469,
@@ -1647,6 +1614,39 @@
       "sg_arg": -0.217,
       "sg_putt": -0.235,
       "sg_total": 0.535
+    }
+  },
+  {
+    "id": 14577,
+    "name": "English, Harris",
+    "first_name": "Harris",
+    "last_name": "English",
+    "country_name": "United States",
+    "continent": "North America",
+    "age": 37,
+    "amateur": false,
+    "difficulty": "top100",
+    "tour": "PGA",
+    "stats": {
+      "Driving Distance": "301.1 yds||tour avg: 299 yds",
+      "Driving Accuracy": "62.4%||tour avg: 61%",
+      "SG: Off the Tee": "+0.17",
+      "SG: Approach": "+0.03",
+      "SG: Around Green": "+0.26",
+      "SG: Putting": "+0.32",
+      "SG: Total": "+0.78"
+    },
+    "form": {
+      "world_ranking": 50
+    },
+    "raw": {
+      "driving_dist": 2.114,
+      "driving_acc": 0.014,
+      "sg_ott": 0.169,
+      "sg_app": 0.031,
+      "sg_arg": 0.261,
+      "sg_putt": 0.316,
+      "sg_total": 0.777
     }
   },
   {
@@ -1980,39 +1980,6 @@
     }
   },
   {
-    "id": 13872,
-    "name": "Bradley, Keegan",
-    "first_name": "Keegan",
-    "last_name": "Bradley",
-    "country_name": "United States",
-    "continent": "North America",
-    "age": 40,
-    "amateur": false,
-    "difficulty": "top100",
-    "tour": "PGA",
-    "stats": {
-      "Driving Distance": "303.5 yds||tour avg: 299 yds",
-      "Driving Accuracy": "60.0%||tour avg: 61%",
-      "SG: Off the Tee": "+0.16",
-      "SG: Approach": "+0.50",
-      "SG: Around Green": "+0.18",
-      "SG: Putting": "-0.08",
-      "SG: Total": "+0.75"
-    },
-    "form": {
-      "world_ranking": 64
-    },
-    "raw": {
-      "driving_dist": 4.476,
-      "driving_acc": -0.01,
-      "sg_ott": 0.158,
-      "sg_app": 0.497,
-      "sg_arg": 0.176,
-      "sg_putt": -0.078,
-      "sg_total": 0.753
-    }
-  },
-  {
     "id": 17543,
     "name": "Kim, Michael",
     "first_name": "Michael",
@@ -2033,7 +2000,7 @@
       "SG: Total": "+0.69"
     },
     "form": {
-      "world_ranking": 65
+      "world_ranking": 64
     },
     "raw": {
       "driving_dist": -2.685,
@@ -2043,6 +2010,39 @@
       "sg_arg": 0.07,
       "sg_putt": 0.465,
       "sg_total": 0.693
+    }
+  },
+  {
+    "id": 13872,
+    "name": "Bradley, Keegan",
+    "first_name": "Keegan",
+    "last_name": "Bradley",
+    "country_name": "United States",
+    "continent": "North America",
+    "age": 40,
+    "amateur": false,
+    "difficulty": "top100",
+    "tour": "PGA",
+    "stats": {
+      "Driving Distance": "303.5 yds||tour avg: 299 yds",
+      "Driving Accuracy": "60.0%||tour avg: 61%",
+      "SG: Off the Tee": "+0.16",
+      "SG: Approach": "+0.50",
+      "SG: Around Green": "+0.18",
+      "SG: Putting": "-0.08",
+      "SG: Total": "+0.75"
+    },
+    "form": {
+      "world_ranking": 65
+    },
+    "raw": {
+      "driving_dist": 4.476,
+      "driving_acc": -0.01,
+      "sg_ott": 0.158,
+      "sg_app": 0.497,
+      "sg_arg": 0.176,
+      "sg_putt": -0.078,
+      "sg_total": 0.753
     }
   },
   {
@@ -2277,39 +2277,6 @@
     }
   },
   {
-    "id": 17576,
-    "name": "Conners, Corey",
-    "first_name": "Corey",
-    "last_name": "Conners",
-    "country_name": "Canada",
-    "continent": "North America",
-    "age": 34,
-    "amateur": false,
-    "difficulty": "top100",
-    "tour": "PGA",
-    "stats": {
-      "Driving Distance": "299.4 yds||tour avg: 299 yds",
-      "Driving Accuracy": "66.2%||tour avg: 61%",
-      "SG: Off the Tee": "+0.32",
-      "SG: Approach": "+0.45",
-      "SG: Around Green": "-0.11",
-      "SG: Putting": "-0.16",
-      "SG: Total": "+0.50"
-    },
-    "form": {
-      "world_ranking": 74
-    },
-    "raw": {
-      "driving_dist": 0.393,
-      "driving_acc": 0.052,
-      "sg_ott": 0.324,
-      "sg_app": 0.447,
-      "sg_arg": -0.109,
-      "sg_putt": -0.16,
-      "sg_total": 0.502
-    }
-  },
-  {
     "id": 32457,
     "name": "Keefer, Johnny",
     "first_name": "Johnny",
@@ -2330,7 +2297,7 @@
       "SG: Total": "+0.38"
     },
     "form": {
-      "world_ranking": 75
+      "world_ranking": 74
     },
     "raw": {
       "driving_dist": 13.209,
@@ -2340,6 +2307,39 @@
       "sg_arg": -0.192,
       "sg_putt": -0.171,
       "sg_total": 0.379
+    }
+  },
+  {
+    "id": 17576,
+    "name": "Conners, Corey",
+    "first_name": "Corey",
+    "last_name": "Conners",
+    "country_name": "Canada",
+    "continent": "North America",
+    "age": 34,
+    "amateur": false,
+    "difficulty": "top100",
+    "tour": "PGA",
+    "stats": {
+      "Driving Distance": "299.4 yds||tour avg: 299 yds",
+      "Driving Accuracy": "66.2%||tour avg: 61%",
+      "SG: Off the Tee": "+0.32",
+      "SG: Approach": "+0.45",
+      "SG: Around Green": "-0.11",
+      "SG: Putting": "-0.16",
+      "SG: Total": "+0.50"
+    },
+    "form": {
+      "world_ranking": 75
+    },
+    "raw": {
+      "driving_dist": 0.393,
+      "driving_acc": 0.052,
+      "sg_ott": 0.324,
+      "sg_app": 0.447,
+      "sg_arg": -0.109,
+      "sg_putt": -0.16,
+      "sg_total": 0.502
     }
   },
   {
@@ -2541,39 +2541,6 @@
     }
   },
   {
-    "id": 23816,
-    "name": "Valimaki, Sami",
-    "first_name": "Sami",
-    "last_name": "Valimaki",
-    "country_name": "Finland",
-    "continent": "Europe",
-    "age": 28,
-    "amateur": false,
-    "difficulty": "top100",
-    "tour": "PGA",
-    "stats": {
-      "Driving Distance": "295.4 yds||tour avg: 299 yds",
-      "Driving Accuracy": "64.7%||tour avg: 61%",
-      "SG: Off the Tee": "+0.06",
-      "SG: Approach": "+0.16",
-      "SG: Around Green": "-0.10",
-      "SG: Putting": "+0.33",
-      "SG: Total": "+0.46"
-    },
-    "form": {
-      "world_ranking": 84
-    },
-    "raw": {
-      "driving_dist": -3.62,
-      "driving_acc": 0.037,
-      "sg_ott": 0.064,
-      "sg_app": 0.156,
-      "sg_arg": -0.096,
-      "sg_putt": 0.334,
-      "sg_total": 0.458
-    }
-  },
-  {
     "id": 23841,
     "name": "Neergaard-Petersen, Rasmus",
     "first_name": "Rasmus",
@@ -2594,7 +2561,7 @@
       "SG: Total": "+0.24"
     },
     "form": {
-      "world_ranking": 85
+      "world_ranking": 84
     },
     "raw": {
       "driving_dist": 2.32,
@@ -2604,6 +2571,39 @@
       "sg_arg": -0.03,
       "sg_putt": 0.058,
       "sg_total": 0.239
+    }
+  },
+  {
+    "id": 23816,
+    "name": "Valimaki, Sami",
+    "first_name": "Sami",
+    "last_name": "Valimaki",
+    "country_name": "Finland",
+    "continent": "Europe",
+    "age": 28,
+    "amateur": false,
+    "difficulty": "top100",
+    "tour": "PGA",
+    "stats": {
+      "Driving Distance": "295.4 yds||tour avg: 299 yds",
+      "Driving Accuracy": "64.7%||tour avg: 61%",
+      "SG: Off the Tee": "+0.06",
+      "SG: Approach": "+0.16",
+      "SG: Around Green": "-0.10",
+      "SG: Putting": "+0.33",
+      "SG: Total": "+0.46"
+    },
+    "form": {
+      "world_ranking": 85
+    },
+    "raw": {
+      "driving_dist": -3.62,
+      "driving_acc": 0.037,
+      "sg_ott": 0.064,
+      "sg_app": 0.156,
+      "sg_arg": -0.096,
+      "sg_putt": 0.334,
+      "sg_total": 0.458
     }
   },
   {
@@ -2726,7 +2726,7 @@
       "SG: Total": "+0.24"
     },
     "form": {
-      "world_ranking": 90
+      "world_ranking": 91
     },
     "raw": {
       "driving_dist": -4.037,
@@ -2759,7 +2759,7 @@
       "SG: Total": "+0.07"
     },
     "form": {
-      "world_ranking": 92
+      "world_ranking": 93
     },
     "raw": {
       "driving_dist": -5.002,
@@ -2769,39 +2769,6 @@
       "sg_arg": -0.115,
       "sg_putt": 0.275,
       "sg_total": 0.067
-    }
-  },
-  {
-    "id": 20085,
-    "name": "Lindell, Oliver",
-    "first_name": "Oliver",
-    "last_name": "Lindell",
-    "country_name": "Finland",
-    "continent": "Europe",
-    "age": 28,
-    "amateur": false,
-    "difficulty": "top100",
-    "tour": "EURO",
-    "stats": {
-      "Driving Distance": "295.9 yds||tour avg: 299 yds",
-      "Driving Accuracy": "59.3%||tour avg: 61%",
-      "SG: Off the Tee": "-0.26",
-      "SG: Approach": "+0.64",
-      "SG: Around Green": "+0.11",
-      "SG: Putting": "-0.02",
-      "SG: Total": "+0.47"
-    },
-    "form": {
-      "world_ranking": 94
-    },
-    "raw": {
-      "driving_dist": -3.121,
-      "driving_acc": -0.017,
-      "sg_ott": -0.256,
-      "sg_app": 0.643,
-      "sg_arg": 0.106,
-      "sg_putt": -0.02,
-      "sg_total": 0.472
     }
   },
   {
@@ -2825,7 +2792,7 @@
       "SG: Total": "+0.25"
     },
     "form": {
-      "world_ranking": 95
+      "world_ranking": 94
     },
     "raw": {
       "driving_dist": -2.787,
@@ -2835,6 +2802,39 @@
       "sg_arg": 0.124,
       "sg_putt": 0.375,
       "sg_total": 0.251
+    }
+  },
+  {
+    "id": 20085,
+    "name": "Lindell, Oliver",
+    "first_name": "Oliver",
+    "last_name": "Lindell",
+    "country_name": "Finland",
+    "continent": "Europe",
+    "age": 28,
+    "amateur": false,
+    "difficulty": "top100",
+    "tour": "EURO",
+    "stats": {
+      "Driving Distance": "295.9 yds||tour avg: 299 yds",
+      "Driving Accuracy": "59.3%||tour avg: 61%",
+      "SG: Off the Tee": "-0.26",
+      "SG: Approach": "+0.64",
+      "SG: Around Green": "+0.11",
+      "SG: Putting": "-0.02",
+      "SG: Total": "+0.47"
+    },
+    "form": {
+      "world_ranking": 95
+    },
+    "raw": {
+      "driving_dist": -3.121,
+      "driving_acc": -0.017,
+      "sg_ott": -0.256,
+      "sg_app": 0.643,
+      "sg_arg": 0.106,
+      "sg_putt": -0.02,
+      "sg_total": 0.472
     }
   },
   {
@@ -2904,39 +2904,6 @@
     }
   },
   {
-    "id": 9771,
-    "name": "Day, Jason",
-    "first_name": "Jason",
-    "last_name": "Day",
-    "country_name": "Australia",
-    "continent": "Oceania",
-    "age": 39,
-    "amateur": false,
-    "difficulty": "top100",
-    "tour": "PGA",
-    "stats": {
-      "Driving Distance": "297.9 yds||tour avg: 299 yds",
-      "Driving Accuracy": "61.9%||tour avg: 61%",
-      "SG: Off the Tee": "-0.06",
-      "SG: Approach": "-0.29",
-      "SG: Around Green": "+0.36",
-      "SG: Putting": "+0.11",
-      "SG: Total": "+0.13"
-    },
-    "form": {
-      "world_ranking": 98
-    },
-    "raw": {
-      "driving_dist": -1.062,
-      "driving_acc": 0.009,
-      "sg_ott": -0.056,
-      "sg_app": -0.289,
-      "sg_arg": 0.365,
-      "sg_putt": 0.113,
-      "sg_total": 0.133
-    }
-  },
-  {
     "id": 19421,
     "name": "Du Plessis, Hennie",
     "first_name": "Hennie",
@@ -2957,7 +2924,7 @@
       "SG: Total": "+0.31"
     },
     "form": {
-      "world_ranking": 99
+      "world_ranking": 98
     },
     "raw": {
       "driving_dist": 9.381,
@@ -2967,6 +2934,39 @@
       "sg_arg": -0.003,
       "sg_putt": -0.206,
       "sg_total": 0.309
+    }
+  },
+  {
+    "id": 9771,
+    "name": "Day, Jason",
+    "first_name": "Jason",
+    "last_name": "Day",
+    "country_name": "Australia",
+    "continent": "Oceania",
+    "age": 39,
+    "amateur": false,
+    "difficulty": "top100",
+    "tour": "PGA",
+    "stats": {
+      "Driving Distance": "297.9 yds||tour avg: 299 yds",
+      "Driving Accuracy": "61.9%||tour avg: 61%",
+      "SG: Off the Tee": "-0.06",
+      "SG: Approach": "-0.29",
+      "SG: Around Green": "+0.36",
+      "SG: Putting": "+0.11",
+      "SG: Total": "+0.13"
+    },
+    "form": {
+      "world_ranking": 99
+    },
+    "raw": {
+      "driving_dist": -1.062,
+      "driving_acc": 0.009,
+      "sg_ott": -0.056,
+      "sg_app": -0.289,
+      "sg_arg": 0.365,
+      "sg_putt": 0.113,
+      "sg_total": 0.133
     }
   },
   {
@@ -3089,7 +3089,7 @@
       "SG: Total": "+0.59"
     },
     "form": {
-      "world_ranking": 104
+      "world_ranking": 103
     },
     "raw": {
       "driving_dist": 8.303,
@@ -3234,36 +3234,36 @@
     }
   },
   {
-    "id": 13126,
-    "name": "Taylor, Nick",
-    "first_name": "Nick",
-    "last_name": "Taylor",
-    "country_name": "Canada",
-    "continent": "North America",
-    "age": 38,
+    "id": 15326,
+    "name": "Sullivan, Andy",
+    "first_name": "Andy",
+    "last_name": "Sullivan",
+    "country_name": "England",
+    "continent": "Europe",
+    "age": 39,
     "amateur": false,
     "difficulty": "field",
-    "tour": "PGA",
+    "tour": "EURO",
     "stats": {
-      "Driving Distance": "291.2 yds||tour avg: 299 yds",
-      "Driving Accuracy": "63.8%||tour avg: 61%",
-      "SG: Off the Tee": "-0.17",
-      "SG: Approach": "-0.10",
-      "SG: Around Green": "+0.17",
-      "SG: Putting": "+0.24",
-      "SG: Total": "+0.14"
+      "Driving Distance": "293.3 yds||tour avg: 299 yds",
+      "Driving Accuracy": "65.7%||tour avg: 61%",
+      "SG: Off the Tee": "+0.09",
+      "SG: Approach": "-0.11",
+      "SG: Around Green": "+0.01",
+      "SG: Putting": "+0.05",
+      "SG: Total": "+0.04"
     },
     "form": {
       "world_ranking": 111
     },
     "raw": {
-      "driving_dist": -7.825,
-      "driving_acc": 0.028,
-      "sg_ott": -0.175,
-      "sg_app": -0.096,
-      "sg_arg": 0.168,
-      "sg_putt": 0.24,
-      "sg_total": 0.137
+      "driving_dist": -5.703,
+      "driving_acc": 0.047,
+      "sg_ott": 0.088,
+      "sg_app": -0.114,
+      "sg_arg": 0.012,
+      "sg_putt": 0.049,
+      "sg_total": 0.035
     }
   },
   {
@@ -3300,39 +3300,6 @@
     }
   },
   {
-    "id": 15326,
-    "name": "Sullivan, Andy",
-    "first_name": "Andy",
-    "last_name": "Sullivan",
-    "country_name": "England",
-    "continent": "Europe",
-    "age": 39,
-    "amateur": false,
-    "difficulty": "field",
-    "tour": "EURO",
-    "stats": {
-      "Driving Distance": "293.3 yds||tour avg: 299 yds",
-      "Driving Accuracy": "65.7%||tour avg: 61%",
-      "SG: Off the Tee": "+0.09",
-      "SG: Approach": "-0.11",
-      "SG: Around Green": "+0.01",
-      "SG: Putting": "+0.05",
-      "SG: Total": "+0.04"
-    },
-    "form": {
-      "world_ranking": 113
-    },
-    "raw": {
-      "driving_dist": -5.703,
-      "driving_acc": 0.047,
-      "sg_ott": 0.088,
-      "sg_app": -0.114,
-      "sg_arg": 0.012,
-      "sg_putt": 0.049,
-      "sg_total": 0.035
-    }
-  },
-  {
     "id": 20730,
     "name": "Perez, Victor",
     "first_name": "Victor",
@@ -3353,7 +3320,7 @@
       "SG: Total": "+0.45"
     },
     "form": {
-      "world_ranking": 114
+      "world_ranking": 113
     },
     "raw": {
       "driving_dist": 2.781,
@@ -3363,6 +3330,39 @@
       "sg_arg": -0.074,
       "sg_putt": 0.134,
       "sg_total": 0.445
+    }
+  },
+  {
+    "id": 13126,
+    "name": "Taylor, Nick",
+    "first_name": "Nick",
+    "last_name": "Taylor",
+    "country_name": "Canada",
+    "continent": "North America",
+    "age": 38,
+    "amateur": false,
+    "difficulty": "field",
+    "tour": "PGA",
+    "stats": {
+      "Driving Distance": "291.2 yds||tour avg: 299 yds",
+      "Driving Accuracy": "63.8%||tour avg: 61%",
+      "SG: Off the Tee": "-0.17",
+      "SG: Approach": "-0.10",
+      "SG: Around Green": "+0.17",
+      "SG: Putting": "+0.24",
+      "SG: Total": "+0.14"
+    },
+    "form": {
+      "world_ranking": 114
+    },
+    "raw": {
+      "driving_dist": -7.825,
+      "driving_acc": 0.028,
+      "sg_ott": -0.175,
+      "sg_app": -0.096,
+      "sg_arg": 0.168,
+      "sg_putt": 0.24,
+      "sg_total": 0.137
     }
   },
   {
@@ -3386,7 +3386,7 @@
       "SG: Total": "-0.15"
     },
     "form": {
-      "world_ranking": 116
+      "world_ranking": 117
     },
     "raw": {
       "driving_dist": -6.394,
@@ -3419,7 +3419,7 @@
       "SG: Total": "+0.05"
     },
     "form": {
-      "world_ranking": 117
+      "world_ranking": 120
     },
     "raw": {
       "driving_dist": 6.875,
@@ -3429,39 +3429,6 @@
       "sg_arg": -0.007,
       "sg_putt": 0.034,
       "sg_total": 0.048
-    }
-  },
-  {
-    "id": 12423,
-    "name": "Kirk, Chris",
-    "first_name": "Chris",
-    "last_name": "Kirk",
-    "country_name": "United States",
-    "continent": "North America",
-    "age": 41,
-    "amateur": false,
-    "difficulty": "field",
-    "tour": "PGA",
-    "stats": {
-      "Driving Distance": "297.9 yds||tour avg: 299 yds",
-      "Driving Accuracy": "61.5%||tour avg: 61%",
-      "SG: Off the Tee": "+0.00",
-      "SG: Approach": "+0.47",
-      "SG: Around Green": "+0.13",
-      "SG: Putting": "-0.34",
-      "SG: Total": "+0.27"
-    },
-    "form": {
-      "world_ranking": 120
-    },
-    "raw": {
-      "driving_dist": -1.144,
-      "driving_acc": 0.005,
-      "sg_ott": 0.003,
-      "sg_app": 0.475,
-      "sg_arg": 0.13,
-      "sg_putt": -0.339,
-      "sg_total": 0.269
     }
   },
   {
@@ -3528,6 +3495,39 @@
       "sg_arg": -0.03,
       "sg_putt": -0.306,
       "sg_total": 0.411
+    }
+  },
+  {
+    "id": 12423,
+    "name": "Kirk, Chris",
+    "first_name": "Chris",
+    "last_name": "Kirk",
+    "country_name": "United States",
+    "continent": "North America",
+    "age": 41,
+    "amateur": false,
+    "difficulty": "field",
+    "tour": "PGA",
+    "stats": {
+      "Driving Distance": "297.9 yds||tour avg: 299 yds",
+      "Driving Accuracy": "61.5%||tour avg: 61%",
+      "SG: Off the Tee": "+0.00",
+      "SG: Approach": "+0.47",
+      "SG: Around Green": "+0.13",
+      "SG: Putting": "-0.34",
+      "SG: Total": "+0.27"
+    },
+    "form": {
+      "world_ranking": 123
+    },
+    "raw": {
+      "driving_dist": -1.144,
+      "driving_acc": 0.005,
+      "sg_ott": 0.003,
+      "sg_app": 0.475,
+      "sg_arg": 0.13,
+      "sg_putt": -0.339,
+      "sg_total": 0.269
     }
   },
   {
@@ -3617,7 +3617,7 @@
       "SG: Total": "-0.00"
     },
     "form": {
-      "world_ranking": 132
+      "world_ranking": 131
     },
     "raw": {
       "driving_dist": 1.248,
@@ -3650,7 +3650,7 @@
       "SG: Total": "+0.55"
     },
     "form": {
-      "world_ranking": 138
+      "world_ranking": 137
     },
     "raw": {
       "driving_dist": 7.879,
@@ -3683,7 +3683,7 @@
       "SG: Total": "+0.26"
     },
     "form": {
-      "world_ranking": 139
+      "world_ranking": 138
     },
     "raw": {
       "driving_dist": -6.02,
@@ -3716,7 +3716,7 @@
       "SG: Total": "-0.24"
     },
     "form": {
-      "world_ranking": 142
+      "world_ranking": 143
     },
     "raw": {
       "driving_dist": 3.648,
@@ -3762,39 +3762,6 @@
     }
   },
   {
-    "id": 17780,
-    "name": "Pendrith, Taylor",
-    "first_name": "Taylor",
-    "last_name": "Pendrith",
-    "country_name": "Canada",
-    "continent": "North America",
-    "age": 35,
-    "amateur": false,
-    "difficulty": "field",
-    "tour": "PGA",
-    "stats": {
-      "Driving Distance": "307.8 yds||tour avg: 299 yds",
-      "Driving Accuracy": "57.4%||tour avg: 61%",
-      "SG: Off the Tee": "+0.24",
-      "SG: Approach": "-0.04",
-      "SG: Around Green": "+0.02",
-      "SG: Putting": "-0.20",
-      "SG: Total": "+0.02"
-    },
-    "form": {
-      "world_ranking": 145
-    },
-    "raw": {
-      "driving_dist": 8.835,
-      "driving_acc": -0.036,
-      "sg_ott": 0.243,
-      "sg_app": -0.041,
-      "sg_arg": 0.018,
-      "sg_putt": -0.201,
-      "sg_total": 0.018
-    }
-  },
-  {
     "id": 10104,
     "name": "Power, Seamus",
     "first_name": "Seamus",
@@ -3815,7 +3782,7 @@
       "SG: Total": "+0.23"
     },
     "form": {
-      "world_ranking": 147
+      "world_ranking": 145
     },
     "raw": {
       "driving_dist": -1.742,
@@ -3825,6 +3792,39 @@
       "sg_arg": 0.132,
       "sg_putt": 0.284,
       "sg_total": 0.225
+    }
+  },
+  {
+    "id": 17780,
+    "name": "Pendrith, Taylor",
+    "first_name": "Taylor",
+    "last_name": "Pendrith",
+    "country_name": "Canada",
+    "continent": "North America",
+    "age": 35,
+    "amateur": false,
+    "difficulty": "field",
+    "tour": "PGA",
+    "stats": {
+      "Driving Distance": "307.8 yds||tour avg: 299 yds",
+      "Driving Accuracy": "57.4%||tour avg: 61%",
+      "SG: Off the Tee": "+0.24",
+      "SG: Approach": "-0.04",
+      "SG: Around Green": "+0.02",
+      "SG: Putting": "-0.20",
+      "SG: Total": "+0.02"
+    },
+    "form": {
+      "world_ranking": 148
+    },
+    "raw": {
+      "driving_dist": 8.835,
+      "driving_acc": -0.036,
+      "sg_ott": 0.243,
+      "sg_app": -0.041,
+      "sg_arg": 0.018,
+      "sg_putt": -0.201,
+      "sg_total": 0.018
     }
   },
   {
@@ -3881,7 +3881,7 @@
       "SG: Total": "+0.24"
     },
     "form": {
-      "world_ranking": 152
+      "world_ranking": 151
     },
     "raw": {
       "driving_dist": -1.19,
@@ -3914,7 +3914,7 @@
       "SG: Total": "+0.45"
     },
     "form": {
-      "world_ranking": 153
+      "world_ranking": 155
     },
     "raw": {
       "driving_dist": 3.696,
@@ -3947,7 +3947,7 @@
       "SG: Total": "+0.10"
     },
     "form": {
-      "world_ranking": 160
+      "world_ranking": 162
     },
     "raw": {
       "driving_dist": -4.41,
@@ -3980,7 +3980,7 @@
       "SG: Total": "-0.09"
     },
     "form": {
-      "world_ranking": 166
+      "world_ranking": 165
     },
     "raw": {
       "driving_dist": -4.806,
@@ -4013,7 +4013,7 @@
       "SG: Total": "+0.40"
     },
     "form": {
-      "world_ranking": 170
+      "world_ranking": 171
     },
     "raw": {
       "driving_dist": -3.712,
@@ -4046,7 +4046,7 @@
       "SG: Total": "+0.19"
     },
     "form": {
-      "world_ranking": 173
+      "world_ranking": 172
     },
     "raw": {
       "driving_dist": 1.248,
@@ -4191,39 +4191,6 @@
     }
   },
   {
-    "id": 14792,
-    "name": "Saddier, Adrien",
-    "first_name": "Adrien",
-    "last_name": "Saddier",
-    "country_name": "France",
-    "continent": "Europe",
-    "age": 34,
-    "amateur": false,
-    "difficulty": "field",
-    "tour": "EURO",
-    "stats": {
-      "Driving Distance": "297.2 yds||tour avg: 299 yds",
-      "Driving Accuracy": "60.1%||tour avg: 61%",
-      "SG: Off the Tee": "-0.36",
-      "SG: Approach": "-0.27",
-      "SG: Around Green": "-0.13",
-      "SG: Putting": "-0.07",
-      "SG: Total": "-0.82"
-    },
-    "form": {
-      "world_ranking": 204
-    },
-    "raw": {
-      "driving_dist": -1.842,
-      "driving_acc": -0.009,
-      "sg_ott": -0.358,
-      "sg_app": -0.265,
-      "sg_arg": -0.13,
-      "sg_putt": -0.071,
-      "sg_total": -0.823
-    }
-  },
-  {
     "id": 14424,
     "name": "Burmester, Dean",
     "first_name": "Dean",
@@ -4244,7 +4211,7 @@
       "SG: Total": "+0.41"
     },
     "form": {
-      "world_ranking": 206
+      "world_ranking": 204
     },
     "raw": {
       "driving_dist": 15.285,
@@ -4254,6 +4221,39 @@
       "sg_arg": 0.05,
       "sg_putt": -0.225,
       "sg_total": 0.407
+    }
+  },
+  {
+    "id": 14792,
+    "name": "Saddier, Adrien",
+    "first_name": "Adrien",
+    "last_name": "Saddier",
+    "country_name": "France",
+    "continent": "Europe",
+    "age": 34,
+    "amateur": false,
+    "difficulty": "field",
+    "tour": "EURO",
+    "stats": {
+      "Driving Distance": "297.2 yds||tour avg: 299 yds",
+      "Driving Accuracy": "60.1%||tour avg: 61%",
+      "SG: Off the Tee": "-0.36",
+      "SG: Approach": "-0.27",
+      "SG: Around Green": "-0.13",
+      "SG: Putting": "-0.07",
+      "SG: Total": "-0.82"
+    },
+    "form": {
+      "world_ranking": 207
+    },
+    "raw": {
+      "driving_dist": -1.842,
+      "driving_acc": -0.009,
+      "sg_ott": -0.358,
+      "sg_app": -0.265,
+      "sg_arg": -0.13,
+      "sg_putt": -0.071,
+      "sg_total": -0.823
     }
   },
   {
@@ -4277,7 +4277,7 @@
       "SG: Total": "-0.06"
     },
     "form": {
-      "world_ranking": 210
+      "world_ranking": 213
     },
     "raw": {
       "driving_dist": 6.854,
@@ -4310,7 +4310,7 @@
       "SG: Total": "-0.67"
     },
     "form": {
-      "world_ranking": 221
+      "world_ranking": 219
     },
     "raw": {
       "driving_dist": -2.787,
@@ -4320,39 +4320,6 @@
       "sg_arg": 0.095,
       "sg_putt": -0.182,
       "sg_total": -0.666
-    }
-  },
-  {
-    "id": 13412,
-    "name": "Olesen, Thorbjorn",
-    "first_name": "Thorbjorn",
-    "last_name": "Olesen",
-    "country_name": "Denmark",
-    "continent": "Europe",
-    "age": 37,
-    "amateur": false,
-    "difficulty": "field",
-    "tour": "PGA",
-    "stats": {
-      "Driving Distance": "300.4 yds||tour avg: 299 yds",
-      "Driving Accuracy": "58.8%||tour avg: 61%",
-      "SG: Off the Tee": "-0.11",
-      "SG: Approach": "-0.04",
-      "SG: Around Green": "+0.04",
-      "SG: Putting": "+0.04",
-      "SG: Total": "-0.07"
-    },
-    "form": {
-      "world_ranking": 223
-    },
-    "raw": {
-      "driving_dist": 1.406,
-      "driving_acc": -0.022,
-      "sg_ott": -0.112,
-      "sg_app": -0.037,
-      "sg_arg": 0.035,
-      "sg_putt": 0.043,
-      "sg_total": -0.072
     }
   }
 ]
